@@ -100,7 +100,7 @@ export const Projects = () => {
         image: "/projects/vetor-pessoal.png",
         href: "https://vetorpessoal.com.br",
         badge: "Web App",
-        backgroundColor: "#0F172A",
+        backgroundColor: "#F6F3EC",
         publishedAt: "2026-01-15",
         updatedAt: "2026-08-20",
       },
