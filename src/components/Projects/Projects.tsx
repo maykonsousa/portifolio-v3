@@ -72,6 +72,36 @@ export const Projects = () => {
   const featuredProjects = useMemo<FeaturedProject[]>(
     () => [
       {
+        id: "quickcup-api",
+        title: t("highlighted.items.quickcupApi.title"),
+        description: t("highlighted.items.quickcupApi.description"),
+        problem: t("highlighted.items.quickcupApi.problem"),
+        architecture: t("highlighted.items.quickcupApi.architecture"),
+        stack: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "Docker", "JaCoCo"],
+        image: "/projects/quickcup-api.png",
+        repoUrl: "https://github.com/didifive/quickcup-api",
+        badge: "Java Back-End · API",
+        category: "featured",
+        backgroundColor: "#0B131E",
+        publishedAt: "2024-11-25",
+        updatedAt: "2024-11-25",
+      },
+      {
+        id: "async-payments-api",
+        title: t("highlighted.items.asyncPaymentsApi.title"),
+        description: t("highlighted.items.asyncPaymentsApi.description"),
+        problem: t("highlighted.items.asyncPaymentsApi.problem"),
+        architecture: t("highlighted.items.asyncPaymentsApi.architecture"),
+        stack: ["Java", "Spring Boot", "AWS SQS", "Gradle", "REST API", "JUnit 5"],
+        image: "/projects/async-payments-api.png",
+        repoUrl: "https://github.com/didifive/desafio-san-zancanela",
+        badge: "Java · Cloud & Mensageria",
+        category: "featured",
+        backgroundColor: "#071318",
+        publishedAt: "2024-09-06",
+        updatedAt: "2024-09-06",
+      },
+      {
         id: "legisvisao",
         title: t("highlighted.items.legisvisao.title"),
         description: t("highlighted.items.legisvisao.description"),
@@ -186,7 +216,7 @@ export const Projects = () => {
       }
     }
 
-    fetchProjects();
+    void fetchProjects();
   }, []);
 
   useEffect(() => {

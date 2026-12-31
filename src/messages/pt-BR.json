@@ -25,7 +25,7 @@
       "Desenvolvedor back-end Java com {yearsDev}+ anos em desenvolvimento e {yearsIT}+ anos em TI. Trabalho com Spring Boot, Apache Camel, Kafka e Azure em ambientes corporativos de alta criticidade no setor financeiro.",
       "Participei da migração de mais de 40 aplicações para versões atuais do Java (8 → 11/17, 11 → 17/21, 17 → 21), implementei cache com Redis em APIs críticas e configurei pipelines de CI/CD e recursos de APIM e Application Gateway com Terraform.",
       "Comecei como autodidata em HTML, CSS e JavaScript no começo dos anos 2000, passei por suporte, infraestrutura e gestão no setor público, e me formei em Sistemas de Informação em 2024. Essa trajetória me deu visão de ponta a ponta: sei do banco à rede, do negócio ao deploy.",
-      "Fora do código, gosto de videogame, anime e de conversar sobre tecnologia."
+      "Fora do código, gosto de videogame, anime e de conversar sobre tecnologia. Inglês técnico/intermediário (leitura, escrita e contexto de trabalho)."
     ],
     "skillsTitle": "Principais Competências",
     "skills": {
@@ -66,18 +66,18 @@
         "type": "Tempo Integral",
         "description": "Atuação em squads de 3 a 10 desenvolvedores em engenharia de integrações, soluções digitais, mercado de capitais e cartões para instituições financeiras.",
         "highlights": [
-          "Migração de mais de 40 aplicações para Java 11, 17 e 21 (a partir de versões 8, 11 e 17).",
+          "Migração completa de mais de 40 aplicações para Java 11, 17 e 21 (a partir de versões 8, 11 e 17) por segurança e fim de ciclo de vida (End-of-Life) de frameworks, com criação de runbooks e skills de IA compartilhadas com o time, além de adequação a padrões da organização, SOLID e mitigação de issues no SonarQube.",
           "Em uma integração crítica com mais de 200 falhas recorrentes por mês, implementei retry no middleware, aprimorei os logs e criei dashboards e alertas. As falhas automáticas caíram para zero, e os alertas passaram a apoiar diretamente o time de negócio nos casos isolados de conflito que exigem ação manual.",
           "Desenvolvimento e sustentação de APIs REST e microsserviços integrados de forma assíncrona com Apache Camel, Kafka, Azure Service Bus/Event Hub e IBM MQ.",
-          "Implementação de cache distribuído com Redis em APIs críticas, reduzindo latência.",
-          "Configuração de pipelines de CI/CD para aplicações Java no Azure e provisionamento de APIM e Application Gateway com Terraform."
+          "Implementação de cache distribuído com Redis em APIs críticas.",
+          "Automatização de pipelines de CI/CD para aplicações Java no Azure e provisionamento de APIM e Application Gateway com Terraform para garantir paridade entre ambientes e conformidade, zerando erros de configuração nos deploys de UAT para PRD."
         ],
         "skills": ["Java 8/11/17/21", "Spring Boot", "Spring Data", "Spring Security", "Apache Camel", "Kafka", "Azure Service Bus / Event Hub", "IBM MQ", "Redis", "Docker", "Kubernetes (AKS)", "Azure DevOps", "Jenkins", "Terraform", "Splunk", "Datadog", "Kibana"]
       },
       "orlandiaAgua": {
         "company": "Prefeitura Municipal de Orlândia",
         "position": "Chefe Administrativo da Divisão de Água e Esgoto",
-        "period": "2014 - 2016",
+        "period": "2014 - 2016 (nomeação interna)",
         "location": "Orlândia, SP - Presencial",
         "type": "Tempo Integral",
         "description": "Liderança do setor administrativo e readequação de processos em operação com mais de 10 mil imóveis e cerca de 10 mil faturas mensais.",
@@ -116,7 +116,7 @@
       {
         "title": "Pós-Graduação em Engenharia de Software Java e IA Corporativa",
         "institution": "UNIPDS / Anhanguera",
-        "period": "Em curso · Conclusão prevista: Fev/2027",
+        "period": "Conclusão prevista: Fev/2027",
         "status": "Em curso",
         "description": "Engenharia backend com Java, APIs, microsserviços, arquitetura de sistemas, concorrência, testes, cloud computing e integração de IA corporativa."
       },
@@ -203,7 +203,7 @@
       "itLabel": "de experiência em TI",
       "dev": "{years}+ anos",
       "devLabel": "de experiência como dev",
-      "endToEnd": "Soluções end-to-end"
+      "endToEnd": "desenvolvimento guiado por specs"
     },
     "ctaProjects": "Ver Projetos",
     "cta": "Entre em Contato",
@@ -225,6 +225,18 @@
         "repository": "Repositório"
       },
       "items": {
+        "quickcupApi": {
+          "title": "QuickCup API",
+          "description": "Backend em Java e Spring Boot para gestão de pedidos e atendimento, com segurança por API Key/Basic Auth, migrações Flyway e cobertura de testes.",
+          "problem": "Centralizar pedidos e controle de acesso por perfil com rastreabilidade, segurança e ambiente reproduzível.",
+          "architecture": "API REST em Java/Spring Boot, Spring Security, PostgreSQL com Flyway, Docker Compose, JaCoCo e documentação OpenAPI/Swagger."
+        },
+        "asyncPaymentsApi": {
+          "title": "Pagamentos Assíncronos API",
+          "description": "API REST em Java que recebe informações de pagamento, valida regras de tipo e publica eventos em fila AWS SQS para processamento assíncrono.",
+          "problem": "Desacoplar o recebimento de pagamentos do processamento pesado mantendo validação síncrona imediata.",
+          "architecture": "Java, Spring Boot, Gradle, integração com AWS SQS, validação de domínio e suíte de testes unitários/integração."
+        },
         "festometria": {
           "title": "Festometria",
           "description": "Calcule a quantidade exata de comidas, bebidas e descartáveis para o seu evento, com lista pronta em embalagens de supermercado.",
@@ -276,7 +288,7 @@
           "tags": ["Java", "Java 8", "Java 11", "Java 17", "Java 21", "Java 25", "Evolução do Java","Streams API", "Records", "Pattern Matching", "Virtual Threads", "Backend"]
         },
         "kubernetes": {
-          "title": "A Empresa dos Deploys Infinitos: Onde os Microserviços Nunca Dormem",
+          "title": "A Empresa dos Deploys Infinitos: Onde os Microsserviços Nunca Dormem",
           "description": "Uma explicação didática do Kubernetes usando a analogia de uma empresa, tornando conceitos como pods, nodes, workloads e autoscaling simples e intuitivos.",
           "tags": ["Kubernetes", "Microsserviços", "Cloud", "Cloud Computing", "DevOps", "Pods", "Containers", "Orquestração de Containers", "Diagnósticos de erros", "Backend"]
         },
@@ -289,7 +301,7 @@
     },
     "github": {
       "title": "Projetos GitHub",
-      "description": "Os {totalProjects} principais projetos públicos do meu GitHub, ordenados por estrelas e forks."
+      "description": "Seleção curada dos {totalProjects} principais repositórios Java e Back-End do meu GitHub."
     }
   },
   "contact": {

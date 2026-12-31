@@ -23,6 +23,8 @@ export const Education = async () => {
   const t = await getTranslations("education");
   const degrees = t.raw("degrees") as EducationDegree[];
   const certifications = t.raw("certifications") as CertificationItem[];
+  const featuredCerts = certifications.filter((c) => !c.title.includes("Fundamentals"));
+  const fundamentalCerts = certifications.filter((c) => c.title.includes("Fundamentals"));
 
   return (
     <section id="education" className="py-20 bg-muted/20">
@@ -83,7 +85,7 @@ export const Education = async () => {
               </div>
 
               <div className="space-y-3">
-                {certifications.map((cert) => (
+                {featuredCerts.map((cert) => (
                   <Card key={cert.title} shadow="soft" interactive="hover">
                     <CardContent className="p-4 flex items-center justify-between gap-4">
                       <div className="min-w-0">
@@ -112,6 +114,30 @@ export const Education = async () => {
                     </CardContent>
                   </Card>
                 ))}
+
+                {fundamentalCerts.length > 0 && (
+                  <Card shadow="soft">
+                    <CardContent className="p-4">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-foreground/60 dark:text-white/60 mb-3">
+                        Microsoft Fundamentals (AZ-900 · DP-900 · AI-900 · SC-900)
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {fundamentalCerts.map((cert) => (
+                          <a
+                            key={cert.title}
+                            href={cert.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-background/70 px-3 py-1 text-xs font-medium text-foreground/85 hover:border-primary hover:text-primary dark:text-white/85 dark:hover:text-emerald-400 transition-colors"
+                          >
+                            <span>{cert.title.replace("Microsoft Certified: ", "")}</span>
+                            <FiExternalLink className="h-3 w-3 opacity-70" />
+                          </a>
+                        ))}
+                      </div>
+                    </CardContent>
+                  </Card>
+                )}
               </div>
             </div>
           </div>

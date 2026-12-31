@@ -14,7 +14,7 @@ export const Hero = () => {
   return (
     <section
       id="hero"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-subtle pt-24 pb-12"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-subtle pt-20 pb-10"
     >
       {/* Background Image */}
       <div
@@ -90,7 +90,7 @@ export const Hero = () => {
             </div>
             <div className="flex flex-col items-center">
               <span className="text-2xl font-bold font-mono text-emerald-800 dark:text-emerald-300">
-                100%
+                SDD + IA
               </span>
               <span className="text-muted-foreground">
                 {t("stats.endToEnd")}

@@ -183,7 +183,7 @@ export function generatePageMetadata({
   const pageUrl = `${localeSiteConfig.url}${normalizedPath}`;
   
   return {
-    title: title || localeSiteConfig.title,
+    title: { absolute: title || localeSiteConfig.title },
     description: description || localeSiteConfig.description,
     alternates: {
       canonical: pageUrl,

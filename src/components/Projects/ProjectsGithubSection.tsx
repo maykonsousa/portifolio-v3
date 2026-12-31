@@ -27,7 +27,7 @@ function GithubProjectCard({ project, emoji }: Readonly<{ project: GithubProject
         <div className="flex items-center justify-between mb-4">
           <div className="text-2xl">{emoji}</div>
           <div className="flex gap-2">
-            <Button variant="ghost" size="icon" href={project.html_url} target="_blank">
+            <Button variant="ghost" size="icon" href={project.html_url} target="_blank" aria-label={`Ver ${project.name} no GitHub`}>
               <FiGithub className="h-4 w-4 text-foreground/70 dark:text-white/80" />
             </Button>
           </div>
@@ -134,8 +134,8 @@ export function ProjectsGithubSection({
             </div>
           </div>
         ) : (
-          pages.map((page, pageIndex) => (
-            <div key={`github-page-${pageIndex}`} className="w-full shrink-0 flex-none snap-start">
+          pages.map((page) => (
+            <div key={`github-page-${page.map((p) => p.id).join("-")}`} className="w-full shrink-0 flex-none snap-start">
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {page.map((project, idx) => (
                   <GithubProjectCard key={project.id} project={project} emoji={emojis[idx % emojis.length]} />
