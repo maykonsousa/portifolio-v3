@@ -69,14 +69,14 @@ export const Header = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-smooth ${
         isScrolled
-          ? "bg-background/80 backdrop-blur-lg shadow-soft"
-          : "md:bg-transparent bg-background/95"
+          ? "bg-background/90 backdrop-blur-lg shadow-soft border-b border-border/60"
+          : "bg-background/60 backdrop-blur-md border-b border-border/30"
       }`}
     >
       <nav className="w-full px-4 sm:px-6 lg:px-8 py-4">
         <div className="flex items-center justify-between w-full">
           {/* Logo */}
-          <div className="text-xl font-bold text-gradient">Luis Zancanela</div>
+          <div className="text-xl font-bold tracking-tight text-gradient">Luis Zancanela</div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
@@ -91,13 +91,13 @@ export const Header = () => {
                   onClick={(e) => handleNavClick(e, item.href)}
                   className={`transition-smooth font-medium cursor-pointer relative ${
                     isActive
-                      ? "text-primary dark:text-emerald-400 font-semibold"
-                      : "text-foreground hover:text-primary dark:hover:text-emerald-400"
+                      ? "text-emerald-800 dark:text-emerald-300 font-semibold"
+                      : "text-foreground/85 hover:text-emerald-800 dark:hover:text-emerald-300"
                   }`}
                 >
                   {item.label}
                   {isActive && (
-                    <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-primary dark:bg-emerald-400 rounded-full transition-all duration-300"></span>
+                    <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-emerald-700 dark:bg-emerald-300 rounded-full transition-all duration-300"></span>
                   )}
                 </a>
               );
@@ -113,22 +113,29 @@ export const Header = () => {
               variant="ghost"
               size="icon"
               href={urls.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
             >
-              <FaGithub className="h-5 w-5" />
+              <FaGithub className="h-5 w-5" aria-hidden="true" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
               href={urls.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
             >
-              <FaLinkedin className="h-5 w-5" />
+              <FaLinkedin className="h-5 w-5" aria-hidden="true" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
               href={urls.mailto}
+              aria-label="Email"
             >
-              <FaRegEnvelope className="h-5 w-5" />
+              <FaRegEnvelope className="h-5 w-5" aria-hidden="true" />
             </Button>
           </div>
 
@@ -137,12 +144,14 @@ export const Header = () => {
             variant="ghost"
             size="icon"
             className="md:hidden"
+            aria-label={isMobileMenuOpen ? t("closeMenu") : t("openMenu")}
+            aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (
-              <FaTimes className="h-5 w-5" />
+              <FaTimes className="h-5 w-5" aria-hidden="true" />
             ) : (
-              <FaAlignJustify className="h-5 w-5" />
+              <FaAlignJustify className="h-5 w-5" aria-hidden="true" />
             )}
           </Button>
         </div>
@@ -160,13 +169,13 @@ export const Header = () => {
                   onClick={(e) => handleNavClick(e, item.href)}
                   className={`block transition-smooth font-medium cursor-pointer relative ${
                     isActive
-                      ? "text-primary dark:text-emerald-400 font-semibold"
-                      : "text-foreground hover:text-primary dark:hover:text-emerald-400"
+                      ? "text-emerald-800 dark:text-emerald-300 font-semibold"
+                      : "text-foreground/85 hover:text-emerald-800 dark:hover:text-emerald-300"
                   }`}
                 >
                   {item.label}
                   {isActive && (
-                    <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-primary dark:bg-emerald-400 rounded-full transition-all duration-300"></span>
+                    <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-emerald-700 dark:bg-emerald-300 rounded-full transition-all duration-300"></span>
                   )}
                 </a>
               );
@@ -175,14 +184,14 @@ export const Header = () => {
               <LanguageSwitcher />
               <ThemeToggle />
               <div className="w-px h-6 bg-border"></div>
-              <Button variant="ghost" size="icon" href={urls.github}>
-                <FaGithub className="h-5 w-5" />
+              <Button variant="ghost" size="icon" href={urls.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <FaGithub className="h-5 w-5" aria-hidden="true" />
               </Button>
-              <Button variant="ghost" size="icon" href={urls.linkedin}>
-                <FaLinkedin className="h-5 w-5" />
+              <Button variant="ghost" size="icon" href={urls.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <FaLinkedin className="h-5 w-5" aria-hidden="true" />
               </Button>
-              <Button variant="ghost" size="icon" href={urls.mailto}>
-                <FaRegEnvelope className="h-5 w-5" />
+              <Button variant="ghost" size="icon" href={urls.mailto} aria-label="Email">
+                <FaRegEnvelope className="h-5 w-5" aria-hidden="true" />
               </Button>
             </div>
           </div>

@@ -72,12 +72,47 @@ export const Projects = () => {
   const featuredProjects = useMemo<FeaturedProject[]>(
     () => [
       {
+        id: "legisvisao",
+        title: t("highlighted.items.legisvisao.title"),
+        description: t("highlighted.items.legisvisao.description"),
+        problem: t("highlighted.items.legisvisao.problem"),
+        architecture: t("highlighted.items.legisvisao.architecture"),
+        stack: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Gemini", "Vitest"],
+        image: "/projects/legisvisao.png",
+        href: "https://legisvisao.com.br",
+        repoUrl: "https://github.com/didifive/legisvisao",
+        badge: "Civic Tech · Local-First",
+        category: "featured",
+        backgroundColor: "#022C22",
+        publishedAt: "2026-08-17",
+        updatedAt: "2026-08-21",
+      },
+      {
+        id: "vetor-pessoal",
+        title: t("highlighted.items.vetorPessoal.title"),
+        description: t("highlighted.items.vetorPessoal.description"),
+        problem: t("highlighted.items.vetorPessoal.problem"),
+        architecture: t("highlighted.items.vetorPessoal.architecture"),
+        stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+        image: "/projects/vetor-pessoal.png",
+        href: "https://vetorpessoal.com.br",
+        badge: "Web App",
+        category: "featured",
+        backgroundColor: "#0F1620",
+        publishedAt: "2026-01-15",
+        updatedAt: "2026-08-20",
+      },
+      {
         id: "festometria",
         title: t("highlighted.items.festometria.title"),
         description: t("highlighted.items.festometria.description"),
+        problem: t("highlighted.items.festometria.problem"),
+        architecture: t("highlighted.items.festometria.architecture"),
+        stack: ["Next.js", "TypeScript", "Tailwind CSS"],
         image: "/projects/festometria.png",
         href: "https://www.festometria.com.br",
         badge: "Web App",
+        category: "featured",
         backgroundColor: "#E8542F",
         publishedAt: "2026-09-27",
         updatedAt: "2026-09-27",
@@ -86,42 +121,27 @@ export const Projects = () => {
         id: "pubMecha",
         title: t("highlighted.items.pubMecha.title"),
         description: t("highlighted.items.pubMecha.description"),
+        problem: t("highlighted.items.pubMecha.problem"),
+        architecture: t("highlighted.items.pubMecha.architecture"),
+        stack: ["Next.js", "TypeScript", "Local-First"],
         image: "/projects/pubmecha.png",
         href: "https://www.pubmecha.com.br",
         badge: "Web App",
+        category: "featured",
         backgroundColor: "#0B0F17",
         publishedAt: "2026-09-06",
         updatedAt: "2026-09-10",
       },
       {
-        id: "vetor-pessoal",
-        title: t("highlighted.items.vetorPessoal.title"),
-        description: t("highlighted.items.vetorPessoal.description"),
-        image: "/projects/vetor-pessoal.png",
-        href: "https://vetorpessoal.com.br",
-        badge: "Web App",
-        backgroundColor: "#F6F3EC",
-        publishedAt: "2026-01-15",
-        updatedAt: "2026-08-20",
-      },
-      {
-        id: "legisvisao",
-        title: t("highlighted.items.legisvisao.title"),
-        description: t("highlighted.items.legisvisao.description"),
-        image: "/projects/legisvisao.png",
-        href: "https://legisvisao.com.br",
-        badge: "Web App",
-        backgroundColor: "#022C22",
-        publishedAt: "2026-08-17",
-        updatedAt: "2026-08-21",
-      },
-      {
         id: "jungle-ir",
         title: t("highlighted.items.jungleIr.title"),
         description: t("highlighted.items.jungleIr.description"),
+        stack: ["React", "Redux", "JavaScript"],
         image: "/projects/jungle-ir.jpeg",
         href: "https://jungle-ir.zancanela.dev.br",
-        badge: "Game",
+        repoUrl: "https://github.com/didifive/jungle-game-react",
+        badge: "Estudo",
+        category: "study",
         backgroundColor: "#0A3A2A",
         publishedAt: "2026-02-14",
         updatedAt: "2021-10-27",
@@ -130,9 +150,12 @@ export const Projects = () => {
         id: "genius",
         title: t("highlighted.items.genius.title"),
         description: t("highlighted.items.genius.description"),
+        stack: ["JavaScript", "HTML", "CSS"],
         image: "/projects/genius.jpeg",
         href: "https://genius.zancanela.dev.br",
-        badge: "Game",
+        repoUrl: "https://github.com/didifive/genesis-dio",
+        badge: "Estudo",
+        category: "study",
         backgroundColor: "#0A3A2A",
         publishedAt: "2026-02-03",
         updatedAt: "2022-02-01",
@@ -196,7 +219,16 @@ export const Projects = () => {
     return true;
   });
 
-  const featuredPages = useMemo(() => chunkItems(featuredProjects, carouselLayout.featuredItemsPerPage), [featuredProjects, carouselLayout.featuredItemsPerPage]);
+  const highlightedMainProjects = useMemo(
+    () => featuredProjects.filter((project) => project.category !== "study"),
+    [featuredProjects]
+  );
+  const studyProjects = useMemo(
+    () => featuredProjects.filter((project) => project.category === "study"),
+    [featuredProjects]
+  );
+
+  const featuredPages = useMemo(() => chunkItems(highlightedMainProjects, carouselLayout.featuredItemsPerPage), [highlightedMainProjects, carouselLayout.featuredItemsPerPage]);
   const githubPages = useMemo(() => chunkItems(filteredProjects, carouselLayout.githubItemsPerPage), [filteredProjects, carouselLayout.githubItemsPerPage]);
   const ebookPages = useMemo(
     () => chunkItems(publishedEbooks, carouselLayout.githubItemsPerPage),
@@ -236,6 +268,7 @@ export const Projects = () => {
 
           <ProjectsFeaturedSection
             pages={featuredPages}
+            studyProjects={studyProjects}
             currentPage={featuredCurrentPage}
             carouselRef={featuredCarouselRef}
             onScroll={() => handleCarouselScroll(featuredCarouselRef, featuredPages.length, setFeaturedCurrentPage)}

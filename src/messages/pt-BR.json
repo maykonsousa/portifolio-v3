@@ -5,7 +5,12 @@
       "about": "Sobre",
       "experience": "Experiência",
       "projects": "Projetos",
-      "contact": "Contato"
+      "contact": "Contato",
+      "openMenu": "Abrir menu de navegação",
+      "closeMenu": "Fechar menu de navegação"
+    },
+    "themeToggle": {
+      "label": "Alternar tema"
     },
     "languageSwitcher": {
       "ptBr": "Português do Brasil",
@@ -14,78 +19,185 @@
   },
   "about": {
     "title": "Sobre Mim",
-    "intro": "Desenvolvedor apaixonado por tecnologia com {yearsIT}+ anos de experiência em TI e {yearsDev}+ anos com desenvolvimento de sistemas, criando soluções inovadoras e escaláveis.",
+    "intro": "Desenvolvedor back-end Java com {yearsDev}+ anos em desenvolvimento de sistemas e {yearsIT}+ anos em TI, focado em sistemas críticos, integrações e entregas de ponta a ponta.",
     "journeyTitle": "Minha Jornada",
     "journey": [
-      "Gosto de codar, jogar videogame, assistir anime e falar de tecnologia, melhor ainda se acompanhado de café.",
-      "Há mais de {yearsIT} anos iniciei a carreira em TI, tendo a oportunidade de atuar em todas as frentes como suporte, infraestrutura, comunicação e sistemas.",
-      "Nos últimos {yearsDev} anos, foquei minha trajetória como desenvolvedor de sistemas, especializando-me em back-end e em soluções robustas, escaláveis e seguras."
+      "Desenvolvedor back-end Java com {yearsDev}+ anos em desenvolvimento e {yearsIT}+ anos em TI. Trabalho com Spring Boot, Apache Camel, Kafka e Azure em ambientes corporativos de alta criticidade no setor financeiro.",
+      "Participei da migração de mais de 40 aplicações para versões atuais do Java (8 → 11/17, 11 → 17/21, 17 → 21), implementei cache com Redis em APIs críticas e configurei pipelines de CI/CD e recursos de APIM e Application Gateway com Terraform.",
+      "Comecei como autodidata em HTML, CSS e JavaScript no começo dos anos 2000, passei por suporte, infraestrutura e gestão no setor público, e me formei em Sistemas de Informação em 2024. Essa trajetória me deu visão de ponta a ponta: sei do banco à rede, do negócio ao deploy.",
+      "Fora do código, gosto de videogame, anime e de conversar sobre tecnologia."
     ],
     "skillsTitle": "Principais Competências",
     "skills": {
-      "backend": ["Java", "Spring Boot", "Apache Camel", "Node.js", "APIs REST", "Mensageria", "Microserviços", "Arquitetura Limpa", "SOLID", "DDD", "SQL", "NoSQL"],
-      "frontend": ["React", "TypeScript", "Next.js", "Angular", "Bootstrap CSS", "Tailwind CSS", "Twelve-Factor Apps"],
-      "cloud": ["Azure", "GCP", "AWS", "Azure DevOps", "Jenkins", "Docker", "Kubernetes"]
+      "backend": ["Java (8–21)", "Spring Boot", "Apache Camel", "APIs REST", "Microsserviços", "Kafka", "Azure Event Hub / Service Bus", "IBM MQ", "Redis", "Clean Architecture", "SOLID", "DDD", "SQL (Postgres/MySQL/Sybase)", "MongoDB / Cosmos DB"],
+      "frontend": ["TypeScript", "React", "Next.js", "Angular", "Tailwind CSS", "Bootstrap CSS"],
+      "cloud": ["Azure (AZ-204)", "Docker", "Kubernetes (AKS)", "Terraform", "Azure DevOps", "Jenkins", "Datadog", "Splunk", "Kibana", "Twelve-Factor Apps", "GCP (projetos)", "AWS (fundamentos)"]
     },
     "highlights": {
       "backend": {
-        "title": "Back-End Developer",
-        "description": "Especializado em tecnologias Java, Spring e Apache Camel"
+        "title": "Back-End Java & Integrações",
+        "description": "APIs REST, microsserviços e mensageria com Spring Boot, Apache Camel, Kafka e MQ"
       },
       "enterprise": {
-        "title": "Experiência Enterprise",
-        "description": "Atuação em soluções corporativas para o setor público e privado"
+        "title": "Sistemas Críticos",
+        "description": "Atuação no setor financeiro e no setor público com foco em estabilidade e disponibilidade"
       },
       "team": {
-        "title": "Trabalho em Equipe",
-        "description": "Experiência em times multidisciplinares e metodologias ágeis"
+        "title": "Aprendizado Rápido & Visão Sistêmica",
+        "description": "Base que une infraestrutura, banco de dados, negócio e desenvolvimento em squads ágeis"
       },
       "quality": {
-        "title": "Foco em Qualidade",
-        "description": "Comprometido com código limpo, escalabilidade e boas práticas"
+        "title": "Observabilidade & Entrega",
+        "description": "Troubleshooting, CI/CD, IaC com Terraform, testes e boas práticas de engenharia"
       }
     }
   },
   "experience": {
     "title": "Experiência Profissional",
-    "subtitle": "Um breve resumo da minha jornada",
+    "subtitle": "Trajetória técnica, entregas e resultados",
     "current": "Atual",
     "techTitle": "Principais Tecnologias:",
     "items": {
       "gft": {
         "company": "GFT Technologies",
-        "position": "Desenvolvedor Backend",
+        "position": "Desenvolvedor Back-End",
         "period": "Mai 2022 - Presente",
         "location": "São Paulo, SP - Remoto",
         "type": "Tempo Integral",
-        "description": "Desenvolvimento e sustentação de sistemas críticos em Java, criando e evoluindo APIs REST e microsserviços com Spring Boot e Apache Camel. Atuação em integrações corporativas complexas com Kafka, Azure Service Bus/Event Hub e IBM MQ, aplicando padrões de resiliência, idempotência e arquitetura distribuída. Trabalho em squads ágeis, contribuindo para modernização de aplicações, observabilidade, troubleshooting e entregas contínuas em ambientes cloud e on‑premise.",
-        "skills": ["Java", "Spring Boot", "Apache Camel", "Azure DevOps", "APIs REST", "Microsserviços", "Integrações corporativas", "Mensageria", "Kafka", "Azure Event Hub", "IBM MQ", "Arquitetura hexagonal", "SAGA", "SQL", "NoSQL", "Docker", "Kubernetes", "Azure", "GCP", "AWS"]
+        "description": "Atuação em squads de 3 a 10 desenvolvedores em engenharia de integrações, soluções digitais, mercado de capitais e cartões para instituições financeiras.",
+        "highlights": [
+          "Migração de mais de 40 aplicações para Java 11, 17 e 21 (a partir de versões 8, 11 e 17).",
+          "Em uma integração crítica com mais de 200 falhas recorrentes por mês, implementei retry no middleware, aprimorei os logs e criei dashboards e alertas. As falhas automáticas caíram para zero, e os alertas passaram a apoiar diretamente o time de negócio nos casos isolados de conflito que exigem ação manual.",
+          "Desenvolvimento e sustentação de APIs REST e microsserviços integrados de forma assíncrona com Apache Camel, Kafka, Azure Service Bus/Event Hub e IBM MQ.",
+          "Implementação de cache distribuído com Redis em APIs críticas, reduzindo latência.",
+          "Configuração de pipelines de CI/CD para aplicações Java no Azure e provisionamento de APIM e Application Gateway com Terraform."
+        ],
+        "skills": ["Java 8/11/17/21", "Spring Boot", "Spring Data", "Spring Security", "Apache Camel", "Kafka", "Azure Service Bus / Event Hub", "IBM MQ", "Redis", "Docker", "Kubernetes (AKS)", "Azure DevOps", "Jenkins", "Terraform", "Splunk", "Datadog", "Kibana"]
+      },
+      "orlandiaAgua": {
+        "company": "Prefeitura Municipal de Orlândia",
+        "position": "Chefe Administrativo da Divisão de Água e Esgoto",
+        "period": "2014 - 2016",
+        "location": "Orlândia, SP - Presencial",
+        "type": "Tempo Integral",
+        "description": "Liderança do setor administrativo e readequação de processos em operação com mais de 10 mil imóveis e cerca de 10 mil faturas mensais.",
+        "highlights": [
+          "Migração do sistema de gestão e implantação da emissão de fatura simultânea à leitura, permitindo ao cidadão consultar o consumo no mesmo dia e distribuindo os atendimentos ao longo do mês.",
+          "Proposta e liderança na implantação da tarifa social e do desconto para pagamento até o vencimento.",
+          "Desenvolvimento de relatórios SQL e gerador/leitor de arquivos para integração entre sistemas."
+        ],
+        "skills": ["Liderança", "Gestão de Processos", "SQL", "Integração via Arquivos", "Migração de Sistemas", "Regras de Negócio"]
       },
       "orlandia": {
         "company": "Prefeitura Municipal de Orlândia",
         "position": "Monitor de Informática",
+        "roleSummary": "Papéis compatíveis: Desenvolvimento de sistemas · Banco de dados e SQL · Integrações bancárias · Infraestrutura e redes · Suporte e homologação",
         "period": "Abr 2007 - Mai 2022",
         "location": "Orlândia, SP - Presencial",
         "type": "Tempo Integral",
-        "description": "Automação de processos e otimização de rotinas críticas com SQL, reduzindo tempos operacionais e garantindo precisão em cálculos tributários e integrações bancárias. Atuação em análise de dados, revisão de regras de negócio, homologação de sistemas e suporte técnico às áreas de operação. Experiência administrativa aplicando visão sistêmica, documentação, parametrização e melhoria contínua.",
-        "skills": ["SQL", "JavaScript", "HTML", "CSS", "PHP", "Visão Sistêmica", "Parametrização", "Integrações bancárias", "Automação de processos", "Análise de dados", "Homologação de sistemas"]
+        "description": "Atuação multifuncional em sistemas e infraestrutura para o município, unindo desenvolvimento de rotinas críticas, integrações bancárias e operação de rede e servidores.",
+        "highlights": [
+          "Criação e manutenção de scripts SQL para cálculo de tributos e relatórios gerenciais em base com mais de 10 mil imóveis.",
+          "Manutenção e criação de scripts e webservices para emissão e registro de boletos bancários.",
+          "Desenvolvimento de páginas web (HTML, CSS, JavaScript, Joomla), implantações e migrações de sistemas.",
+          "Planejamento e manutenção de infraestrutura (servidores Windows/Linux, rede cabeada, fibra ótica, wireless, DNS, DHCP, AD e e-mail) e suporte presencial/remoto."
+        ],
+        "skills": ["SQL", "Webservices", "Integrações Bancárias", "JavaScript", "HTML", "CSS", "PHP", "Windows Server", "Linux", "Redes", "Homologação de Sistemas"]
       }
     }
   },
+  "education": {
+    "title": "Formação & Certificações",
+    "subtitle": "Base acadêmica sólida aliada a certificações oficiais em nuvem, DevOps e engenharia com IA",
+    "academicTitle": "Formação Acadêmica",
+    "certificationsTitle": "Certificações Verificáveis",
+    "verifyLabel": "Verificar",
+    "degrees": [
+      {
+        "title": "Pós-Graduação em Engenharia de Software Java e IA Corporativa",
+        "institution": "UNIPDS / Anhanguera",
+        "period": "Em curso · Conclusão prevista: Fev/2027",
+        "status": "Em curso",
+        "description": "Engenharia backend com Java, APIs, microsserviços, arquitetura de sistemas, concorrência, testes, cloud computing e integração de IA corporativa."
+      },
+      {
+        "title": "Bacharelado em Sistemas de Informação",
+        "institution": "UNIFRAN (Universidade de Franca)",
+        "period": "2024",
+        "description": "Ciclo de vida de desenvolvimento (SDLC), engenharia de software e projeto prático com Java, Spring Boot e tecnologias web."
+      },
+      {
+        "title": "Bacharelado em Administração de Empresas",
+        "institution": "Faculdade de Orlândia",
+        "period": "2011",
+        "description": "Gestão, análise financeira, operações e processos organizacionais, base para a visão sistêmica e de negócio."
+      },
+      {
+        "title": "Técnico em Informática",
+        "institution": "ETEC Prof. Alcídio de Souza Prado",
+        "period": "2003",
+        "description": "Fundamentos de hardware, infraestrutura e lógica de programação."
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Microsoft Certified: Azure Developer Associate (AZ-204)",
+        "issuer": "Microsoft Learn",
+        "category": "Associate",
+        "url": "https://learn.microsoft.com/pt-br/users/zancanelaluiscarlos-0895/credentials/85903d17f500e950"
+      },
+      {
+        "title": "Microsoft Applied Skills: Segurança em pipelines com Azure DevOps",
+        "issuer": "Microsoft Learn",
+        "category": "DevSecOps",
+        "url": "https://learn.microsoft.com/api/credentials/share/pt-br/ZancanelaLuisCarlos-0895/E745ECF4AACDDBE0?sharingId=D28D0DA391ED06B1"
+      },
+      {
+        "title": "GitHub Copilot",
+        "issuer": "GitHub / Credly",
+        "category": "AI",
+        "url": "https://www.credly.com/badges/a472f232-0b55-4822-bb6c-836e1e525ee7/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Cloud",
+        "url": "https://www.credly.com/badges/433d9e4f-04e8-42ec-975f-f5b89547cd71/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Data",
+        "url": "https://www.credly.com/badges/12c28b03-28c6-4c95-8a27-69787b37cf7d/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "AI",
+        "url": "https://www.credly.com/badges/207329b7-ada9-4c95-a5c8-e263bc30bea0/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Security",
+        "url": "https://www.credly.com/badges/8a3fbf21-b697-4272-9b75-685fccfc103c/linked_in_profile"
+      }
+    ]
+  },
   "footer": {
-    "tagline": "Desenvolvedor Back-End apaixonado por criar soluções inovadoras e de alta escala.",
+    "tagline": "Desenvolvedor Back-End Java focado em sistemas críticos, integrações e soluções de ponta a ponta.",
     "navTitle": "Navegação",
-    "talkTitle": "Quer falar?",
-    "talkText": "Bora falar sobre tecnologia, sistemas e Java?",
+    "talkTitle": "Quer conversar?",
+    "talkText": "Precisa discutir um projeto, integração ou oportunidade técnica?",
     "button": "Entre em Contato",
     "copyright": "Todos os direitos reservados."
   },
   "hero": {
     "name": "Luis Zancanela",
-    "badge": "Software Engineer",
-    "title": "Construindo sistemas críticos em Java com integrações complexas e experiências modernas em TypeScript",
-    "subtitle": "APIs críticas • Microsserviços • Integrações • Cloud • React/Next.js quando o desafio pede uma interface forte",
-    "description": "Transformo sistemas complexos em soluções estáveis, escaláveis e fáceis de evoluir. Meu foco está em backend Java, mas eu também entrego front-end com experiência real em UX, performance e consistência visual.",
+    "badge": "Desenvolvedor Java Back-End",
+    "title": "Backend Java para sistemas críticos: APIs, integrações e cloud",
+    "subtitle": "Microsserviços • Mensageria e integrações • Azure e Kubernetes",
+    "description": "Atuo há mais de {years} anos com desenvolvimento, hoje em sistemas do setor financeiro. Aprendo rápido, resolvo problemas e entrego do código ao deploy.",
     "stats": {
       "it": "{years}+ anos",
       "itLabel": "de experiência em TI",
@@ -93,6 +205,7 @@
       "devLabel": "de experiência como dev",
       "endToEnd": "Soluções end-to-end"
     },
+    "ctaProjects": "Ver Projetos",
     "cta": "Entre em Contato",
     "scroll": "Role para baixo"
   },
@@ -102,27 +215,39 @@
     "button": "Ver Mais no GitHub",
     "highlighted": {
       "title": "Projetos em destaque",
+      "studyTitle": "Projetos de Estudo",
       "labels": {
         "publishedOn": "Publicado em",
         "updatedOn": "Atualizado em",
-        "visitSite": "Visitar"
+        "visitSite": "Visitar",
+        "problem": "Problema",
+        "architecture": "Decisões técnicas",
+        "repository": "Repositório"
       },
       "items": {
         "festometria": {
           "title": "Festometria",
-          "description": "Calcule a quantidade exata de comidas, bebidas e descartáveis para o seu evento. Receba uma lista pronta em embalagens de supermercados."
+          "description": "Calcule a quantidade exata de comidas, bebidas e descartáveis para o seu evento, com lista pronta em embalagens de supermercado.",
+          "problem": "Planejar compras de eventos costuma gerar desperdício ou falta de itens por cálculo manual impreciso.",
+          "architecture": "Aplicação web client-side com regras de conversão por perfil de convidados e unidades comerciais."
         },
         "pubMecha": {
           "title": "PubMecha",
-          "description": "Hub para criar, revisar e publicar mensagens em Telegram, WhatsApp e Discord com dados salvos exclusivamente no seu dispositivo."
+          "description": "Hub para criar, revisar e publicar mensagens em Telegram, WhatsApp e Discord com dados salvos apenas no seu dispositivo.",
+          "problem": "Publicar comunicados em múltiplos canais exige formatação repetitiva e expõe rascunhos a serviços de terceiros.",
+          "architecture": "Arquitetura Local-First em navegador com persistência local e adaptação de formato por canal."
         },
         "vetorPessoal": {
           "title": "Vetor Pessoal",
-          "description": "Mais do que currículo: organize sua trajetória, conquistas e metas, mas também descubra e planeje seu propósito de vida e carreira. Evolua com autoconhecimento, propósito e impacto."
+          "description": "Plataforma para organizar trajetória profissional, conquistas, metas e planejamento de carreira com clareza.",
+          "problem": "Profissionais têm dificuldade para estruturar experiências com foco em impacto e alinhar metas de carreira.",
+          "architecture": "Aplicação Next.js modular com fluxos guiados de autoavaliação e estruturação de entregas."
         },
         "legisvisao": {
           "title": "LegisVisão",
-          "description": "Plataforma cívica e transparente para descobrir afinidade com Deputados Federais e Partidos com base em votações nominais reais no Plenário da Câmara dos Deputados de forma 100% privada (Local-First)."
+          "description": "Plataforma gratuita onde o cidadão opina em leis reais e descobre quais deputados e partidos votam como ele, sem cadastro e com privacidade no navegador.",
+          "problem": "Votos nominais da Câmara são públicos, mas cheios de ruído (votações simbólicas, homenagens e juridiquês), dificultando a comparação real.",
+          "architecture": "Funil de curadoria (15.350 proposições para 196 utilizáveis), modelagem por texto-base/destaques/emendas, resumos neutros com Gemini, Local-First e Wilson Score (95%)."
         },
         "genius": {
           "title": "Genius",
@@ -130,16 +255,19 @@
         },
         "jungleIr": {
           "title": "Jungle IR",
-          "description": "Jogo de plataforma com desafios e obstáculos. Desenvolvido para estudo de lógica, manipulação do DOM e eventos com React."
+          "description": "Jogo de plataforma com desafios e obstáculos. Desenvolvido para estudo de lógica, manipulação do DOM e eventos com React e Redux."
         }
       }
     },
     "ebooks":{
-      "title": "Ebooks publicados",
-      "description": "Ebooks sobre tecnologias e desenvolvimento de sistemas publicados no LinkedIn.",
+      "title": "Conteúdo Técnico & Ebooks",
+      "description": "Materiais técnicos sobre Java, Kubernetes e integrações com Apache Camel publicados no LinkedIn.",
       "labels": {
         "publishedOn": "Publicado em",
-        "viewOnLinkedIn": "Ver no LinkedIn"
+        "viewOnLinkedIn": "Ver no LinkedIn",
+        "coverAlt": "Capa do ebook {title}",
+        "coverUnavailable": "Capa indisponível",
+        "generatingCover": "Gerando capa..."
       },
       "items": {
         "javaVersions": {
@@ -165,12 +293,12 @@
     }
   },
   "contact": {
-    "title": "Vamos Conversar?",
-    "subtitle": "Estou sempre aberto para trocar uma ideia sobre tecnologia, discutir novos projetos ou oportunidades criativas.",
+    "title": "Contato",
+    "subtitle": "Para conversas técnicas, oportunidades ou demandas de projeto, descreva o que você precisa e respondo por e-mail.",
     "infoTitle": "Informações de Contato",
     "socialTitle": "Redes Sociais",
-    "availabilityTitle": "Disponível para ajudar e aprender",
-    "availabilityText": "Sempre disponível para colaborar em projetos, tirar dúvidas ou explorar novas ideias. Em constante aprendizado em tecnologias. Sinta-se à vontade para entrar em contato.",
+    "availabilityTitle": "Atuação & Escopo",
+    "availabilityText": "Desenvolvimento backend em Java e Spring Boot, integrações corporativas com mensageria e aplicações web ponta a ponta.",
     "formTitle": "Envie uma Mensagem",
     "labels": {
       "name": "Nome *",
@@ -181,8 +309,8 @@
     "placeholders": {
       "name": "Seu nome completo",
       "email": "Seu melhor email",
-      "subject": "Sobre o que gostaria de conversar?",
-      "message": "Descreva seu projeto ou ideia em detalhes..."
+      "subject": "Ex: Oportunidade Java, integração de sistemas ou projeto web",
+      "message": "Descreva o contexto da vaga, desafio técnico ou projeto..."
     },
     "contactInfo": {
       "email": "Email",

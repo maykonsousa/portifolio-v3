@@ -23,3 +23,9 @@ export const Section = ({
     </section>
   );
 };
+
+export const SectionDivider = () => (
+  <div aria-hidden="true" className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="h-px w-full bg-linear-to-r from-transparent via-emerald-700/20 to-transparent dark:via-emerald-400/25" />
+  </div>
+);

@@ -24,9 +24,14 @@ export type FeaturedProject = {
   id: string;
   title: string;
   description: string;
+  problem?: string;
+  architecture?: string;
+  stack?: string[];
   image?: string | null;
   href: string;
+  repoUrl?: string;
   badge: string;
+  category?: "featured" | "study";
   backgroundColor?: string;
   publishedAt?: string;
   updatedAt?: string;

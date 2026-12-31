@@ -5,7 +5,12 @@
       "about": "About",
       "experience": "Experience",
       "projects": "Projects",
-      "contact": "Contact"
+      "contact": "Contact",
+      "openMenu": "Open navigation menu",
+      "closeMenu": "Close navigation menu"
+    },
+    "themeToggle": {
+      "label": "Toggle theme"
     },
     "languageSwitcher": {
       "ptBr": "Brazilian Portuguese",
@@ -14,78 +19,185 @@
   },
   "about": {
     "title": "About Me",
-    "intro": "Technology enthusiast with {yearsIT}+ years of IT experience and {yearsDev}+ years in software development, building innovative and scalable solutions.",
+    "intro": "Java back-end developer with {yearsDev}+ years in software development and {yearsIT}+ years in IT, focused on mission-critical systems, integrations, and end-to-end delivery.",
     "journeyTitle": "My Journey",
     "journey": [
-      "I enjoy coding, playing videogames, watching anime, and talking about technology, even better with coffee.",
-      "More than {yearsIT} years ago I started my IT career, working across support, infrastructure, communication, and systems.",
-      "Over the last {yearsDev} years, I have focused on software development, specializing in backend solutions that are robust, scalable, and secure."
+      "Java back-end developer with {yearsDev}+ years in software development and {yearsIT}+ years in IT. I work with Spring Boot, Apache Camel, Kafka, and Azure in high-criticality enterprise environments in the financial sector.",
+      "I participated in migrating over 40 applications to modern Java versions (8 → 11/17, 11 → 17/21, 17 → 21), implemented Redis caching in critical APIs, and configured CI/CD pipelines as well as APIM and Application Gateway resources with Terraform.",
+      "I started as a self-taught developer in HTML, CSS, and JavaScript in the early 2000s, worked across support, infrastructure, and management in the public sector, and earned my B.S. in Information Systems in 2024. This path gave me an end-to-end perspective: from database to network, from business rules to deployment.",
+      "Outside of code, I enjoy video games, anime, and talking about technology."
     ],
     "skillsTitle": "Core Skills",
     "skills": {
-      "backend": ["Java", "Spring Boot", "Apache Camel", "Node.js", "REST APIs", "Messaging", "Microservices", "Clean Architecture", "SOLID", "DDD", "SQL", "NoSQL"],
-      "frontend": ["React", "TypeScript", "Next.js", "Angular", "Bootstrap CSS", "Tailwind CSS", "Twelve-Factor Apps"],
-      "cloud": ["Azure", "GCP", "AWS", "Azure DevOps", "Jenkins", "Docker", "Kubernetes"]
+      "backend": ["Java (8–21)", "Spring Boot", "Apache Camel", "REST APIs", "Microservices", "Kafka", "Azure Event Hub / Service Bus", "IBM MQ", "Redis", "Clean Architecture", "SOLID", "DDD", "SQL (Postgres/MySQL/Sybase)", "MongoDB / Cosmos DB"],
+      "frontend": ["TypeScript", "React", "Next.js", "Angular", "Tailwind CSS", "Bootstrap CSS"],
+      "cloud": ["Azure (AZ-204)", "Docker", "Kubernetes (AKS)", "Terraform", "Azure DevOps", "Jenkins", "Datadog", "Splunk", "Kibana", "Twelve-Factor Apps", "GCP (projects)", "AWS (fundamentals)"]
     },
     "highlights": {
       "backend": {
-        "title": "Back-End Developer",
-        "description": "Specialized in Java, Spring, and Apache Camel technologies"
+        "title": "Java Back-End & Integrations",
+        "description": "REST APIs, microservices, and messaging with Spring Boot, Apache Camel, Kafka, and MQ"
       },
       "enterprise": {
-        "title": "Enterprise Experience",
-        "description": "Delivered corporate solutions for public and private sectors"
+        "title": "Mission-Critical Systems",
+        "description": "Experience in the financial and public sectors focused on stability and high availability"
       },
       "team": {
-        "title": "Team Collaboration",
-        "description": "Worked in multidisciplinary teams and agile methodologies"
+        "title": "Fast Learning & Systems Thinking",
+        "description": "Foundation combining infrastructure, databases, business rules, and agile squad development"
       },
       "quality": {
-        "title": "Quality Focus",
-        "description": "Committed to clean code, scalability, and best practices"
+        "title": "Observability & Delivery",
+        "description": "Troubleshooting, CI/CD, IaC with Terraform, testing, and software engineering best practices"
       }
     }
   },
   "experience": {
     "title": "Professional Experience",
-    "subtitle": "A brief summary of my journey",
+    "subtitle": "Technical trajectory, deliveries, and impact",
     "current": "Current",
     "techTitle": "Main Technologies:",
     "items": {
       "gft": {
         "company": "GFT Technologies",
-        "position": "Backend Developer",
+        "position": "Back-End Developer",
         "period": "May 2022 - Present",
         "location": "São Paulo, SP - Remote",
         "type": "Full Time",
-        "description": "Development and maintenance of critical Java systems, building and evolving REST APIs and microservices using Spring Boot and Apache Camel. Work on complex enterprise integrations with Kafka, Azure Service Bus/Event Hub, and IBM MQ, applying resilience patterns, idempotency, and distributed architecture. Collaboration in agile squads, contributing to application modernization, observability, troubleshooting, and continuous delivery across cloud and on‑premise environments.",
-        "skills": ["Java", "Spring Boot", "Apache Camel", "Microservices", "REST APIs", "Enterprise Integrations", "Messaging", "Kafka", "IBM MQ", "Hexagonal Architecture", "SAGA",  "SQL", "NoSQL", "Docker", "Kubernetes"]
+        "description": "Working in squads of 3 to 10 developers on integration engineering, digital solutions, capital markets, and card systems for financial institutions.",
+        "highlights": [
+          "Migrated over 40 applications to Java 11, 17, and 21 (from versions 8, 11, and 17).",
+          "In a critical integration with over 200 recurring monthly failures, implemented middleware retry, improved logging, and built dashboards and alerts. Automated failures dropped to zero, and alerts now directly support the business team on isolated conflict cases requiring manual action.",
+          "Developed and maintained REST APIs and microservices integrated asynchronously with Apache Camel, Kafka, Azure Service Bus/Event Hub, and IBM MQ.",
+          "Implemented distributed caching with Redis in critical APIs, reducing latency.",
+          "Configured CI/CD pipelines for Java applications on Azure and provisioned APIM and Application Gateway with Terraform."
+        ],
+        "skills": ["Java 8/11/17/21", "Spring Boot", "Spring Data", "Spring Security", "Apache Camel", "Kafka", "Azure Service Bus / Event Hub", "IBM MQ", "Redis", "Docker", "Kubernetes (AKS)", "Azure DevOps", "Jenkins", "Terraform", "Splunk", "Datadog", "Kibana"]
+      },
+      "orlandiaAgua": {
+        "company": "Orlândia City Hall",
+        "position": "Administrative Head of Water & Sewage Division",
+        "period": "2014 - 2016",
+        "location": "Orlândia, SP - On-site",
+        "type": "Full Time",
+        "description": "Led the administrative department and redesigned processes for an operation serving over 10,000 properties and ~10,000 monthly invoices.",
+        "highlights": [
+          "Migrated the management system and rolled out simultaneous meter-reading and invoice issuance, allowing citizens to check consumption the same day and smoothing service demand throughout the month.",
+          "Proposed and led the implementation of the social tariff and early-payment discount.",
+          "Built SQL reports and file generators/parsers for inter-system integration."
+        ],
+        "skills": ["Leadership", "Process Management", "SQL", "File-based Integration", "System Migration", "Business Rules"]
       },
       "orlandia": {
         "company": "Orlândia City Hall",
-        "position": "IT Technician",
+        "position": "IT Specialist",
+        "roleSummary": "Equivalent roles: Systems development · Databases & SQL · Banking integrations · Infrastructure & networking · Support & QA",
         "period": "Apr 2007 - May 2022",
         "location": "Orlândia, SP - On-site",
         "type": "Full Time",
-        "description": "Process automation and optimization of critical operational routines using SQL, reducing execution time and ensuring accuracy in tax calculations and banking integrations. Work in data analysis, business rule validation, system homologation, and technical support for operational teams. Administrative experience applying systems thinking, documentation, configuration, and continuous improvement to enhance reliability and efficiency.",
-        "skills": ["SQL", "JavaScript", "HTML", "CSS", "PHP", "Systems Thinking", "System Configuration", "Banking Integrations", "Process Automation", "Data Analysis", "System Homologation"]
+        "description": "Cross-functional role in municipal systems and infrastructure, combining development of critical routines, banking integrations, and server/network operations.",
+        "highlights": [
+          "Created and maintained SQL scripts for tax calculation and management reports across a database of 10,000+ properties.",
+          "Built and maintained scripts and webservices for issuing and registering bank payment slips.",
+          "Developed web pages (HTML, CSS, JavaScript, Joomla) and handled system deployments and migrations.",
+          "Planned and maintained infrastructure (Windows/Linux servers, wired/fiber/wireless networks, DNS, DHCP, AD, and email) alongside on-site/remote support."
+        ],
+        "skills": ["SQL", "Webservices", "Banking Integrations", "JavaScript", "HTML", "CSS", "PHP", "Windows Server", "Linux", "Networking", "System Homologation"]
       }
     }
   },
+  "education": {
+    "title": "Education & Certifications",
+    "subtitle": "Strong academic foundation combined with official certifications in cloud, DevOps, and AI engineering",
+    "academicTitle": "Academic Background",
+    "certificationsTitle": "Verifiable Certifications",
+    "verifyLabel": "Verify",
+    "degrees": [
+      {
+        "title": "Postgraduate in Java Software Engineering and Corporate AI",
+        "institution": "UNIPDS / Anhanguera",
+        "period": "In progress · Expected: Feb/2027",
+        "status": "In progress",
+        "description": "Backend engineering with Java, APIs, microservices, system architecture, concurrency, testing, cloud computing, and corporate AI integration."
+      },
+      {
+        "title": "B.S. in Information Systems",
+        "institution": "UNIFRAN (University of Franca)",
+        "period": "2024",
+        "description": "Software development lifecycle (SDLC), software engineering, and hands-on capstone with Java, Spring Boot, and web technologies."
+      },
+      {
+        "title": "B.A. in Business Administration",
+        "institution": "Faculdade de Orlândia",
+        "period": "2011",
+        "description": "Management, financial analysis, operations, and organizational processes—foundation for business and systems thinking."
+      },
+      {
+        "title": "IT Technician",
+        "institution": "ETEC Prof. Alcídio de Souza Prado",
+        "period": "2003",
+        "description": "Hardware, infrastructure, and programming fundamentals."
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Microsoft Certified: Azure Developer Associate (AZ-204)",
+        "issuer": "Microsoft Learn",
+        "category": "Associate",
+        "url": "https://learn.microsoft.com/pt-br/users/zancanelaluiscarlos-0895/credentials/85903d17f500e950"
+      },
+      {
+        "title": "Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps",
+        "issuer": "Microsoft Learn",
+        "category": "DevSecOps",
+        "url": "https://learn.microsoft.com/api/credentials/share/pt-br/ZancanelaLuisCarlos-0895/E745ECF4AACDDBE0?sharingId=D28D0DA391ED06B1"
+      },
+      {
+        "title": "GitHub Copilot",
+        "issuer": "GitHub / Credly",
+        "category": "AI",
+        "url": "https://www.credly.com/badges/a472f232-0b55-4822-bb6c-836e1e525ee7/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Cloud",
+        "url": "https://www.credly.com/badges/433d9e4f-04e8-42ec-975f-f5b89547cd71/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Data",
+        "url": "https://www.credly.com/badges/12c28b03-28c6-4c95-8a27-69787b37cf7d/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "AI",
+        "url": "https://www.credly.com/badges/207329b7-ada9-4c95-a5c8-e263bc30bea0/linked_in_profile"
+      },
+      {
+        "title": "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
+        "issuer": "Microsoft / Credly",
+        "category": "Security",
+        "url": "https://www.credly.com/badges/8a3fbf21-b697-4272-9b75-685fccfc103c/linked_in_profile"
+      }
+    ]
+  },
   "footer": {
-    "tagline": "Backend developer passionate about building innovative and high-scale solutions.",
+    "tagline": "Java Back-End Developer focused on mission-critical systems, integrations, and end-to-end solutions.",
     "navTitle": "Navigation",
     "talkTitle": "Want to talk?",
-    "talkText": "Want to talk about technology, systems, and Java?",
+    "talkText": "Need to discuss a project, integration, or technical opportunity?",
     "button": "Contact Me",
     "copyright": "All rights reserved."
   },
   "hero": {
     "name": "Luis Zancanela",
-    "badge": "Software Engineer",
-    "title": "Crafting resilient Java systems, advanced integrations, and modern TypeScript experiences.",
-    "subtitle": "Critical APIs • Microservices • Integrations • Cloud • React/Next.js when the challenge needs a strong interface",
-    "description": "I turn complex systems into stable, scalable, and easy-to-evolve solutions. My focus is backend Java, but I also deliver front-end work with real UX, performance, and visual consistency awareness.",
+    "badge": "Java Back-End Developer",
+    "title": "Java back-end for mission-critical systems: APIs, integrations, and cloud",
+    "subtitle": "Microservices • Messaging & Integrations • Azure & Kubernetes",
+    "description": "Over {years} years in software development, currently building systems in the financial sector. Fast learner, production problem-solver, delivering from code to deployment.",
     "stats": {
       "it": "{years}+ years",
       "itLabel": "of experience in IT",
@@ -93,6 +205,7 @@
       "devLabel": "of experience as a dev",
       "endToEnd": "End-to-end solutions"
     },
+    "ctaProjects": "View Projects",
     "cta": "Contact Me",
     "scroll": "Scroll down"
   },
@@ -102,27 +215,39 @@
     "button": "View More on GitHub",
     "highlighted": {
       "title": "Highlighted Projects",
+      "studyTitle": "Study Projects",
       "labels": {
         "publishedOn": "Published on",
         "updatedOn": "Updated on",
-        "visitSite": "Visit Site"
+        "visitSite": "Visit",
+        "problem": "Problem",
+        "architecture": "Technical decisions",
+        "repository": "Repository"
       },
       "items": {
         "festometria": {
           "title": "Festometria",
-          "description": "Calculate the exact amount of food, beverages, and disposable supplies for your event. Get a ready-to-shop list organized by supermarket package sizes."
+          "description": "Calculate the exact amount of food, beverages, and disposable supplies for your event, with a ready-to-shop list in supermarket package sizes.",
+          "problem": "Manual event shopping planning often leads to waste or missing items due to inaccurate estimates.",
+          "architecture": "Client-side web app with guest-profile conversion rules and retail packaging units."
         },
         "pubMecha": {
           "title": "PubMecha",
-          "description": "Hub for creating, reviewing, and publishing messages on Telegram, WhatsApp, and Discord with data saved exclusively on your device ."
+          "description": "Hub for creating, reviewing, and publishing messages on Telegram, WhatsApp, and Discord with data saved exclusively on your device.",
+          "problem": "Publishing announcements across multiple channels requires repetitive formatting and exposes drafts to third-party servers.",
+          "architecture": "Browser Local-First architecture with local persistence and per-channel formatting."
         },
         "vetorPessoal": {
           "title": "Vetor Pessoal",
-          "description": "More than a resume: organize your journey, achievements, and goals — and also discover and plan your life and career purpose. Grow through self‑knowledge, purpose, and impact."
+          "description": "Platform to organize your professional journey, achievements, goals, and career planning with clarity.",
+          "problem": "Professionals struggle to structure experiences around measurable impact and align career goals.",
+          "architecture": "Modular Next.js application with guided self-assessment and career-structuring flows."
         },
         "legisvisao": {
           "title": "LegisVisão",
-          "description": "Civic and independent platform to discover political affinity with Federal Deputies and Parties based on real roll-call votes in the Chamber of Deputies with 100% Local-First privacy."
+          "description": "Free civic platform where citizens vote on real bills and see which deputies and parties match their views, no sign-up required and private in the browser.",
+          "problem": "Official legislative roll-call data is public but full of noise (symbolic votes, tributes, and legalese), making real comparison difficult.",
+          "architecture": "Data curation funnel (15,350 bills down to 196 usable), base-text/highlights/amendments modeling, neutral Gemini summaries, Local-First storage, and 95% Wilson Score."
         },
         "genius": {
           "title": "Genius",
@@ -130,31 +255,34 @@
         },
         "jungleIr": {
           "title": "Jungle IR",
-          "description": "A platform game with challenges and obstacles. Developed for studying logic, DOM manipulation, and event handling with React."
+          "description": "A platform game with challenges and obstacles. Developed for studying logic, DOM manipulation, and event handling with React and Redux."
         }
       }
     },
-    "ebooks":{
-      "title": "Published E‑books",
-      "description": "E‑books on technology and software development published on LinkedIn.",
+    "ebooks": {
+      "title": "Technical Content & E-books",
+      "description": "Technical materials on Java, Kubernetes, and Apache Camel integrations published on LinkedIn.",
       "labels": {
         "publishedOn": "Published on",
-        "viewOnLinkedIn": "View on LinkedIn"
+        "viewOnLinkedIn": "View on LinkedIn",
+        "coverAlt": "Cover of e-book {title}",
+        "coverUnavailable": "Cover unavailable",
+        "generatingCover": "Generating cover..."
       },
       "items": {
         "javaVersions": {
-          "title": "Java Bushidō – From Java 8 to 25 (Java Bushidō - Do Java 8 ao 25: cortes precisos na evolução)",
-          "description": "A practical guide explaining the evolution of Java from version 8 to 25, presenting the most important features in a clear and progressive way. This e‑book is available in Brazilian Portuguese.",
+          "title": "Java Bushidō – From Java 8 to 25: precise cuts in evolution",
+          "description": "A practical guide presenting the evolution of Java from version 8 to 25, explaining the most important features clearly and progressively for developers getting started with the language. (Available in Portuguese)",
           "tags": ["Java", "Java 8", "Java 11", "Java 17", "Java 21", "Java 25", "Java Evolution", "Streams API", "Records", "Pattern Matching", "Virtual Threads", "Backend"]
         },
         "kubernetes": {
-          "title": "The Company of Infinite Deploys (A Empresa dos Deploys Infinitos: Onde os Microserviços Nunca Dormem)",
-          "description": "A didactic explanation of Kubernetes using the analogy of a company, making concepts like pods, nodes, workloads, and autoscaling intuitive. This e‑book is available in Brazilian Portuguese.",
+          "title": "The Company of Infinite Deploys: Where Microservices Never Sleep",
+          "description": "A didactic explanation of Kubernetes using the analogy of a company, making concepts like pods, nodes, workloads, and autoscaling simple and intuitive. (Available in Portuguese)",
           "tags": ["Kubernetes", "Microservices", "Cloud", "Cloud Computing", "DevOps", "Pods", "Containers", "Container Orchestration", "Error Diagnostics", "Backend"]
         },
         "apacheCamel": {
-          "title": "The Awakening of the Java Warrior (O Despertar do Guerreiro Java: A Arte Shinobi dos Microsserviços Apache Camel)",
-          "description": "A microservices architecture built with Java and Apache Camel, demonstrating asynchronous communication between services with Spring Boot integration. This e‑book is available in Brazilian Portuguese.",
+          "title": "The Awakening of the Java Warrior: The Shinobi Art of Apache Camel Microservices",
+          "description": "A microservices architecture built with Java and Apache Camel for routing, demonstrating asynchronous communication between services (Kage and Shinobi) with Spring Boot integration. (Available in Portuguese)",
           "tags": ["Apache Camel", "Spring Boot", "Messaging", "ActiveMQ", "Distributed Architecture", "EIP (Enterprise Integration Patterns)", "Systems Integration", "Backend"]
         }
       }
@@ -165,12 +293,12 @@
     }
   },
   "contact": {
-    "title": "Let's Talk?",
-    "subtitle": "I'm always open to discussing technology, new projects, or creative opportunities.",
+    "title": "Contact",
+    "subtitle": "For technical conversations, opportunities, or project inquiries, describe what you need and I will reply by email.",
     "infoTitle": "Contact Info",
     "socialTitle": "Social Links",
-    "availabilityTitle": "Open to Help and Learn",
-    "availabilityText": "Always available to collaborate on projects, answer questions, or explore new ideas. Constantly learning new technologies. Feel free to reach out.",
+    "availabilityTitle": "Focus & Scope",
+    "availabilityText": "Back-end development in Java and Spring Boot, enterprise messaging integrations, and end-to-end web applications.",
     "formTitle": "Send a Message",
     "labels": {
       "name": "Name *",
@@ -181,8 +309,8 @@
     "placeholders": {
       "name": "Your full name",
       "email": "Your best email",
-      "subject": "What would you like to talk about?",
-      "message": "Write your message here..."
+      "subject": "e.g., Java role, systems integration, or web project",
+      "message": "Describe the role context, technical challenge, or project..."
     },
     "contactInfo": {
       "email": "Email",

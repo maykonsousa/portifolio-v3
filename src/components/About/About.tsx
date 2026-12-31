@@ -57,15 +57,20 @@ export const About = async () => {
                 <h3 className="text-2xl font-semibold text-foreground dark:text-white">
                   {t("journeyTitle")}
                 </h3>
-                <p>
-                  {journey[0]}
+                <p className="text-foreground/85 dark:text-white/90 leading-relaxed">
+                  {t("journey.0", { yearsIT, yearsDev })}
                 </p>
-                <p>
-                  {t("journey.1", { yearsIT })}
+                <p className="text-foreground/85 dark:text-white/90 leading-relaxed">
+                  {t("journey.1", { yearsIT, yearsDev })}
                 </p>
-                <p>
-                  {t("journey.2", { yearsDev })}
+                <p className="text-foreground/85 dark:text-white/90 leading-relaxed">
+                  {t("journey.2", { yearsIT, yearsDev })}
                 </p>
+                {journey[3] && (
+                  <p className="text-sm text-foreground/70 dark:text-white/75 leading-relaxed">
+                    {journey[3]}
+                  </p>
+                )}
               </div>
 
               {/* Skills Categories */}
