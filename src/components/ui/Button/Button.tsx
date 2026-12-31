@@ -61,6 +61,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           href={href}
           ref={ref as React.Ref<HTMLAnchorElement>}
           target={target}
+          rel={target === "_blank" ? "noopener noreferrer" : undefined}
           {...(props as React.AnchorHTMLAttributes<HTMLAnchorElement>)}
         />
       );

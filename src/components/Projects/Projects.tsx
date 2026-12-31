@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Button } from "../ui/Button";
 import { FiGithub } from "react-icons/fi";
-import type { GithubProjectEnriched } from "@/app/api/github/route";
+import { CURATED_REPOS, GITHUB_USERNAME } from "@/lib/curatedRepos";
 import { chunkItems, getCarouselLayout } from "./Projects.helpers";
 import { ProjectsEbooksSection } from "./ProjectsEbooksSection";
 import { ProjectsFeaturedSection } from "./ProjectsFeaturedSection";
@@ -12,12 +12,10 @@ import type { CarouselLayout, EbookItem, FeaturedProject } from "./Projects.type
 import { useTranslations } from "next-intl";
 
 export const Projects = () => {
-  const GITHUB_USERNAME = "didifive";
   const t = useTranslations("projects");
   const javaVersionsTags = t.raw("ebooks.items.javaVersions.tags") as string[];
   const kubernetesTags = t.raw("ebooks.items.kubernetes.tags") as string[];
   const apacheCamelTags = t.raw("ebooks.items.apacheCamel.tags") as string[];
-  const [projects, setProjects] = useState<GithubProjectEnriched[]>([]);
   const [ebooks] = useState<EbookItem[]>([
     {
       id: "ebook-java-versions",
@@ -50,8 +48,6 @@ export const Projects = () => {
       publishedAt: "2025-06-09",
     },
   ]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
   const [carouselLayout, setCarouselLayout] = useState<CarouselLayout>({
     featuredItemsPerPage: 1,
     githubItemsPerPage: 1,
@@ -196,30 +192,6 @@ export const Projects = () => {
 
 
   useEffect(() => {
-    async function fetchProjects() {
-      try {
-        setLoading(true);
-        setError(null);
-
-        const res = await fetch("/api/github");
-        if (!res.ok) throw new Error("Erro ao buscar projetos do GitHub");
-        const data: GithubProjectEnriched[] = await res.json();
-        setProjects(data);
-      } catch (err: unknown) {
-        if (err instanceof Error) {
-          setError(err.message);
-        } else {
-          setError("Erro desconhecido");
-        }
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    void fetchProjects();
-  }, []);
-
-  useEffect(() => {
     const updateLayout = () => {
       setCarouselLayout(getCarouselLayout(window.innerWidth));
     };
@@ -229,25 +201,6 @@ export const Projects = () => {
 
     return () => window.removeEventListener("resize", updateLayout);
   }, []);
-
-  const filteredProjects = projects.filter((project) => {
-    const name = (project.name || "").toLowerCase();
-    const homepage = (project.homepage || "").toLowerCase();
-    const html = (project.html_url || "").toLowerCase();
-
-    if (
-      name.includes("vetor") ||
-      homepage.includes("vetorpessoal") ||
-      html.includes("vetorpessoal") ||
-      name.includes("legisvisao") ||
-      homepage.includes("legisvisao") ||
-      html.includes("legisvisao")
-    ) {
-      return false;
-    }
-
-    return true;
-  });
 
   const highlightedMainProjects = useMemo(
     () => featuredProjects.filter((project) => project.category !== "study"),
@@ -259,7 +212,7 @@ export const Projects = () => {
   );
 
   const featuredPages = useMemo(() => chunkItems(highlightedMainProjects, carouselLayout.featuredItemsPerPage), [highlightedMainProjects, carouselLayout.featuredItemsPerPage]);
-  const githubPages = useMemo(() => chunkItems(filteredProjects, carouselLayout.githubItemsPerPage), [filteredProjects, carouselLayout.githubItemsPerPage]);
+  const githubPages = useMemo(() => chunkItems(CURATED_REPOS, carouselLayout.githubItemsPerPage), [carouselLayout.githubItemsPerPage]);
   const ebookPages = useMemo(
     () => chunkItems(publishedEbooks, carouselLayout.githubItemsPerPage),
     [publishedEbooks, carouselLayout.githubItemsPerPage]
@@ -319,9 +272,7 @@ export const Projects = () => {
             carouselRef={githubCarouselRef}
             onScroll={() => handleCarouselScroll(githubCarouselRef, githubPages.length, setGithubCurrentPage)}
             onDotSelect={(page) => goToCarouselPage(githubCarouselRef, page)}
-            loading={loading}
-            error={error}
-            totalProjects={filteredProjects.length}
+            totalProjects={CURATED_REPOS.length}
           />
 
           <div className="text-center mt-12">

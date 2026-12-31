@@ -301,7 +301,15 @@
     },
     "github": {
       "title": "Projetos GitHub",
-      "description": "Seleção curada dos {totalProjects} principais repositórios Java e Back-End do meu GitHub."
+      "description": "Seleção de {totalProjects} APIs Java com Spring Boot, testes e documentação.",
+      "repoAriaLabel": "Ver {name} no GitHub",
+      "items": {
+        "desafio-api-java": "API REST de adoção de animais com autenticação JWT, Spring Security, cobertura JaCoCo, 50+ testes automatizados e documentação OpenAPI 3.",
+        "ess-api": "API REST para gestão escolar (estudantes, cursos, turmas, matrículas e notas) com 30+ testes (JUnit 5, Mockito, MockMvc) e OpenAPI.",
+        "queue-service-api": "API REST com PostgreSQL para controle de senhas e filas de atendimento multidepartamento, com documentação Swagger.",
+        "peoplehub": "API REST para cadastro de pessoas e endereços com Flyway, OpenAPI 3 e cobertura de testes.",
+        "taskboard-api": "API REST para gerenciamento de board de tarefas com Docker Compose e Swagger UI."
+      }
     }
   },
   "contact": {

@@ -1,5 +1,3 @@
-import type { GithubProjectEnriched } from "@/app/api/github/route";
-
 export type CarouselLayout = {
   featuredItemsPerPage: number;
   githubItemsPerPage: number;
@@ -37,5 +35,3 @@ export type FeaturedProject = {
   updatedAt?: string;
 };
 
-
-export type GithubProject = GithubProjectEnriched;
