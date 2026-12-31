@@ -1,9 +1,11 @@
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { Education } from "@/components/Education";
 import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Projects } from "@/components/Projects";
+import { SectionDivider } from "@/components/Section";
 import { routing } from "@/i18n/routing";
 import { generatePageMetadata, getLocaleSiteConfig, isSupportedLocale } from "@/lib/metadata";
 import { setRequestLocale } from "next-intl/server";
@@ -41,9 +43,15 @@ export default async function LocaleHome({
   return (
     <>
       <Hero />
+      <SectionDivider />
       <About />
+      <SectionDivider />
       <Experience />
+      <SectionDivider />
+      <Education />
+      <SectionDivider />
       <Projects />
+      <SectionDivider />
       <Contact />
       <Footer />
     </>

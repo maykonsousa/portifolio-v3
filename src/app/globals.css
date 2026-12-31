@@ -16,6 +16,9 @@
 }
 
 @theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
@@ -143,70 +146,71 @@
 }
 
 @utility text-gradient {
-  /* Gradient text */
-  background: var(--gradient-primary);
+  /* High-contrast gradient text */
+  background: var(--gradient-text);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* Modern Developer Portfolio Design System 
-All colors MUST be HSL. Tech-inspired gradients and professional styling.
+All colors MUST be HSL. Architectural Emerald palette with WCAG AA/AAA contrast.
 */
 
 @layer base {
   :root {
-    /* Core backgrounds - clean and modern */
-    --background: 0 0% 100%;
-    --foreground: 145 15% 15%;
+    /* Core backgrounds - crisp off-white with subtle sage tint */
+    --background: 150 14% 98%;
+    --foreground: 155 24% 11%;
 
-    /* Card system - elevated surfaces */
+    /* Card system - elevated pure surfaces */
     --card: 0 0% 100%;
-    --card-foreground: 145 15% 15%;
+    --card-foreground: 155 24% 11%;
 
     /* Popover surfaces */
     --popover: 0 0% 100%;
-    --popover-foreground: 145 15% 15%;
+    --popover-foreground: 155 24% 11%;
 
-    /* Primary brand - tech green */
-    --primary: 145 63% 40%;           /* Darker green for better contrast with white text */
+    /* Primary brand - authoritative forest emerald (6.09:1 contrast with white) */
+    --primary: 154 68% 26%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 145 63% 60%;      /* Slightly softer glow to match the darker primary */
+    --primary-glow: 154 58% 36%;
 
-    /* Secondary - elegant emerald */
-    --secondary: 160 84% 39%;         /* Emerald (Tailwind emerald-600) */
-    --secondary-foreground: 0 0% 100%;
+    /* Secondary - soft sage surface with deep forest text */
+    --secondary: 154 28% 91%;
+    --secondary-foreground: 154 65% 20%;
 
-    /* Muted content */
-    --muted: 145 20% 95%;
-    --muted-foreground: 145 10% 40%;
+    /* Muted content - 5.6:1 contrast on background/card */
+    --muted: 150 14% 94%;
+    --muted-foreground: 155 12% 36%;
 
-    /* Accent - lighter green */
-    --accent: 145 63% 80%;
-    --accent-foreground: 145 15% 20%;
+    /* Accent - subtle emerald hover surface */
+    --accent: 154 30% 92%;
+    --accent-foreground: 155 24% 14%;
 
     /* Status colors */
-    --destructive: 0 84% 60%;
+    --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 100%;
-    --success: 145 63% 49%;
+    --success: 154 68% 26%;
     --success-foreground: 0 0% 100%;
 
     /* Borders and inputs */
-    --border: 145 20% 90%;
-    --input: 145 20% 90%;
-    --ring: 145 63% 49%;
+    --border: 152 16% 87%;
+    --input: 152 16% 84%;
+    --ring: 154 68% 32%;
 
     /* Tech gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(145, 63%, 40%), hsl(160, 84%, 34%));
-    --gradient-secondary: linear-gradient(135deg, hsl(160, 84%, 34%), hsl(145, 63%, 60%));
-    --gradient-hero: linear-gradient(135deg, hsl(145, 63%, 40%) 0%, hsl(160, 84%, 34%) 50%, hsl(145, 63%, 60%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(145, 20%, 98%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(154, 68%, 26%), hsl(166, 72%, 24%));
+    --gradient-secondary: linear-gradient(135deg, hsl(166, 72%, 24%), hsl(154, 58%, 34%));
+    --gradient-hero: linear-gradient(135deg, hsl(154, 68%, 26%) 0%, hsl(166, 72%, 22%) 55%, hsl(154, 58%, 34%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(150, 14%, 98%) 0%, hsl(152, 18%, 95%) 100%);
+    --gradient-text: linear-gradient(135deg, hsl(155, 65%, 22%), hsl(168, 70%, 24%));
 
     /* Elegant shadows */
-    --shadow-soft: 0 2px 8px hsl(145, 15%, 15%, 0.08);
-    --shadow-medium: 0 4px 16px hsl(145, 15%, 15%, 0.12);
-    --shadow-strong: 0 8px 32px hsl(145, 15%, 15%, 0.16);
-    --shadow-glow: 0 0 40px hsl(145, 63%, 70%, 0.3);
+    --shadow-soft: 0 2px 8px hsl(155, 24%, 11%, 0.06);
+    --shadow-medium: 0 4px 16px hsl(155, 24%, 11%, 0.1);
+    --shadow-strong: 0 8px 32px hsl(155, 24%, 11%, 0.14);
+    --shadow-glow: 0 0 36px hsl(154, 58%, 36%, 0.22);
 
     /* Smooth animations */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -214,57 +218,81 @@ All colors MUST be HSL. Tech-inspired gradients and professional styling.
 
     --radius: 0.5rem;
 
-    --sidebar-background: 145 20% 98%;
-    --sidebar-foreground: 145 15% 26%;
-    --sidebar-primary: 145 63% 24%;
+    --sidebar-background: 150 14% 98%;
+    --sidebar-foreground: 155 20% 22%;
+    --sidebar-primary: 154 68% 24%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 145 10% 95%;
-    --sidebar-accent-foreground: 145 15% 10%;
-    --sidebar-border: 145 20% 90%;
-    --sidebar-ring: 145 63% 49%;
+    --sidebar-accent: 152 14% 94%;
+    --sidebar-accent-foreground: 155 24% 12%;
+    --sidebar-border: 152 16% 87%;
+    --sidebar-ring: 154 68% 32%;
   }
 
   .dark {
-    /* Dark mode - professional dark theme */
-    --background: 145 15% 13%;
-    --foreground: 145 14% 96%;
+    /* Dark mode - neutral IDE graphite with emerald accents */
+    --background: 0 0% 12%;
+    --foreground: 0 0% 94%;
 
-    --card: 145 15% 16%;
-    --card-foreground: 145 14% 96%;
+    --card: 0 0% 16%;
+    --card-foreground: 0 0% 94%;
 
-    --popover: 145 15% 16%;
-    --popover-foreground: 145 14% 96%;
+    --popover: 0 0% 17%;
+    --popover-foreground: 0 0% 94%;
 
-    --primary: 145 63% 42%;
+    /* Primary - rich emerald with WCAG AA contrast for white text */
+    --primary: 156 64% 32%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 145 63% 58%;
+    --primary-glow: 156 62% 46%;
 
-    --secondary: 160 84% 25%;
-    --secondary-foreground: 145 14% 96%;
+    /* Secondary - neutral graphite pill surface with crisp IDE-mint text */
+    --secondary: 0 0% 21%;
+    --secondary-foreground: 154 68% 72%;
 
-    --muted: 145 15% 18%;
-    --muted-foreground: 145 10% 55%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
 
-    --accent: 145 63% 70%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 0 0% 22%;
+    --accent-foreground: 0 0% 96%;
 
-    --destructive: 0 84% 60%;
+    --destructive: 0 72% 48%;
     --destructive-foreground: 0 0% 100%;
-    --success: 145 63% 49%;
+    --success: 156 64% 34%;
     --success-foreground: 0 0% 100%;
 
-    --border: 145 15% 20%;
-    --input: 145 15% 20%;
-    --ring: 145 63% 49%;
+    --border: 0 0% 24%;
+    --input: 0 0% 26%;
+    --ring: 156 64% 52%;
 
-    --sidebar-background: 145 15% 10%;
-    --sidebar-foreground: 145 10% 95%;
-    --sidebar-primary: 145 63% 22%;
+    --gradient-primary: linear-gradient(135deg, hsl(156, 64%, 32%), hsl(168, 66%, 28%));
+    --gradient-secondary: linear-gradient(135deg, hsl(168, 66%, 28%), hsl(156, 60%, 40%));
+    --gradient-hero: linear-gradient(135deg, hsl(156, 64%, 32%) 0%, hsl(168, 66%, 26%) 55%, hsl(156, 60%, 40%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0, 0%, 12%) 0%, hsl(0, 0%, 14%) 100%);
+    --gradient-text: linear-gradient(135deg, hsl(154, 72%, 66%), hsl(168, 68%, 62%));
+
+    --shadow-soft: 0 2px 8px hsl(0, 0%, 4%, 0.28);
+    --shadow-medium: 0 4px 16px hsl(0, 0%, 4%, 0.36);
+    --shadow-strong: 0 8px 32px hsl(0, 0%, 4%, 0.45);
+    --shadow-glow: 0 0 40px hsl(156, 64%, 48%, 0.22);
+
+    --sidebar-background: 0 0% 11%;
+    --sidebar-foreground: 0 0% 94%;
+    --sidebar-primary: 156 64% 32%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 145 10% 15%;
-    --sidebar-accent-foreground: 145 10% 95%;
-    --sidebar-border: 145 10% 15%;
-    --sidebar-ring: 145 63% 49%;
+    --sidebar-accent: 0 0% 18%;
+    --sidebar-accent-foreground: 0 0% 94%;
+    --sidebar-border: 0 0% 22%;
+    --sidebar-ring: 156 64% 52%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 

@@ -3,6 +3,10 @@ import { Resend } from "resend";
 import { urls } from "@/lib/urls";
 
 export async function GET() {
+  if (process.env.NODE_ENV !== "development") {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
+  }
+
   try {
     if (!process.env.RESEND_API_KEY) {
       return NextResponse.json(

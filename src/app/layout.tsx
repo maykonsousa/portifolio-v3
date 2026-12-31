@@ -1,9 +1,22 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { HomeStructuredData } from "@/components/StructuredData";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { defaultMetadata, generateViewport } from "@/lib/metadata";
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = defaultMetadata;
 export const viewport: Viewport = generateViewport();
@@ -16,7 +29,7 @@ export default function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html suppressHydrationWarning>
+    <html suppressHydrationWarning className={`${jakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
         <HomeStructuredData />
         <link rel="preload" href="/flags/br.svg" as="image" />

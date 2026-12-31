@@ -10,15 +10,15 @@ export function isSupportedLocale(locale: string | undefined): locale is Support
 
 const localeConfigs: Record<SupportedLocale, { title: string; description: string; ogLocale: string }> = {
   "pt-BR": {
-    title: "Luis Zancanela - Desenvolvedor Back-End | Java, Spring, TypeScript, Azure",
+    title: "Luis Zancanela - Desenvolvedor Java Back-End | APIs, Integrações e Cloud",
     description:
-      "Portfólio de Luis Zancanela, desenvolvedor back-end especializado em Java, Spring Boot, Apache Camel e TypeScript. Mais de 5 anos de experiência em desenvolvimento de soluções modernas e eficientes na nuvem.",
+      "Portfólio de Luis Zancanela, desenvolvedor back-end Java especializado em APIs REST, microsserviços, integrações com Apache Camel e Kafka, Azure, Kubernetes e Terraform.",
     ogLocale: "pt_BR",
   },
   "en-US": {
-    title: "Luis Zancanela - Backend Engineer | Java, Spring, TypeScript, Azure",
+    title: "Luis Zancanela - Java Backend Engineer | APIs, Integrations & Cloud",
     description:
-      "Portfolio of Luis Zancanela, a backend engineer specializing in Java, Spring Boot, Apache Camel, and TypeScript. More than 5 years of experience building modern and efficient cloud solutions.",
+      "Portfolio of Luis Zancanela, a Java backend engineer specializing in REST APIs, microservices, integrations with Apache Camel and Kafka, Azure, Kubernetes, and Terraform.",
     ogLocale: "en_US",
   },
 };
@@ -43,6 +43,10 @@ export const siteConfig = {
     "apis",
     "rest",
     "restful",
+    "kafka",
+    "redis",
+    "terraform",
+    "kubernetes",
     "docker",
     "cloud",
     "azure",

@@ -7,18 +7,22 @@ import { FiCalendar, FiMapPin } from "react-icons/fi";
 type ExperienceItem = {
   company: string;
   position: string;
+  roleSummary?: string;
   period: string;
   location: string;
   description: string;
+  highlights?: string[];
   skills: string[];
   current: boolean;
 };
 
 export const Experience = async () => {
   const t = await getTranslations("experience");
+  const rawItems = t.raw("items") as Record<string, Omit<ExperienceItem, "current">>;
   const experiences: ExperienceItem[] = [
-    { ...(t.raw("items.gft") as Omit<ExperienceItem, "current">), current: true },
-    { ...(t.raw("items.orlandia") as Omit<ExperienceItem, "current">), current: false },
+    { ...rawItems.gft, current: true },
+    ...(rawItems.orlandiaAgua ? [{ ...rawItems.orlandiaAgua, current: false }] : []),
+    { ...rawItems.orlandia, current: false },
   ];
 
   return (
@@ -89,6 +93,20 @@ export const Experience = async () => {
                       <p className="text-foreground/80 dark:text-white/90 mb-4 leading-relaxed">
                         {exp.description}
                       </p>
+
+                      {exp.roleSummary && (
+                        <p className="text-xs md:text-sm text-primary dark:text-emerald-400 font-medium mb-4">
+                          {exp.roleSummary}
+                        </p>
+                      )}
+
+                      {exp.highlights && exp.highlights.length > 0 && (
+                        <ul className="list-disc pl-5 space-y-2 text-sm text-foreground/80 dark:text-white/90 mb-5 leading-relaxed">
+                          {exp.highlights.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      )}
 
                       {/* Skills */}
                       <div>

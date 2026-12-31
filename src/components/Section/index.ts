@@ -1,2 +1,2 @@
-export { Section } from './Section';
+export { Section, SectionDivider } from './Section';
 

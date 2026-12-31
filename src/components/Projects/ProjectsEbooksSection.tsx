@@ -27,18 +27,27 @@ function EbookCard({ ebook, cover, hasError }: Readonly<{ ebook: EbookItem; cove
   let coverContent: React.ReactNode;
 
   if (cover) {
-    coverContent = <Image src={cover} alt={`Capa do ebook ${ebook.title}`} className="h-full w-full object-contain object-center" />;
+    coverContent = (
+      <Image
+        src={cover}
+        alt={t("ebooks.labels.coverAlt", { title: ebook.title })}
+        fill
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        className="object-contain object-center"
+        unoptimized={cover.startsWith("data:") || cover.startsWith("blob:")}
+      />
+    );
   } else if (hasError) {
-    coverContent = <div className="flex h-full w-full items-center justify-center bg-transparent text-foreground/60 dark:text-white/60">Capa indisponível</div>;
+    coverContent = <div className="flex h-full w-full items-center justify-center bg-transparent text-muted-foreground text-sm">{t("ebooks.labels.coverUnavailable")}</div>;
   } else {
-    coverContent = <div className="flex h-full w-full items-center justify-center bg-transparent text-foreground/50 dark:text-white/50 text-sm">Gerando capa...</div>;
+    coverContent = <div className="flex h-full w-full items-center justify-center bg-transparent text-muted-foreground text-sm">{t("ebooks.labels.generatingCover")}</div>;
   }
 
   return (
     <Card className="shadow-soft hover:shadow-medium transition-smooth group flex flex-col h-full w-full min-w-0 overflow-hidden">
       <CardContent className="p-0 flex-1">
         <div className="flex h-full flex-col">
-          <div className="aspect-[3/4] flex w-full items-center justify-center overflow-hidden bg-transparent">
+          <div className="relative aspect-[3/4] flex w-full items-center justify-center overflow-hidden bg-transparent">
             {coverContent}
           </div>
 
