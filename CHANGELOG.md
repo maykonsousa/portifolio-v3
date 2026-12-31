@@ -1,3 +1,10 @@
+## [1.11.1](https://github.com/didifive/portifolio/compare/v1.11.0...v1.11.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* resolve ESLint and SonarLint warnings in Projects and LanguageSwitcher ([5dc4f35](https://github.com/didifive/portifolio/commit/5dc4f35003539a2e3f2184581cf684af49ba6bb7))
+
 # [1.11.0](https://github.com/didifive/portifolio/compare/v1.10.0...v1.11.0) (2026-12-31)
 
 
