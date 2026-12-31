@@ -25,7 +25,7 @@
       "Java back-end developer with {yearsDev}+ years in software development and {yearsIT}+ years in IT. I work with Spring Boot, Apache Camel, Kafka, and Azure in high-criticality enterprise environments in the financial sector.",
       "I participated in migrating over 40 applications to modern Java versions (8 → 11/17, 11 → 17/21, 17 → 21), implemented Redis caching in critical APIs, and configured CI/CD pipelines as well as APIM and Application Gateway resources with Terraform.",
       "I started as a self-taught developer in HTML, CSS, and JavaScript in the early 2000s, worked across support, infrastructure, and management in the public sector, and earned my B.S. in Information Systems in 2024. This path gave me an end-to-end perspective: from database to network, from business rules to deployment.",
-      "Outside of code, I enjoy video games, anime, and talking about technology."
+      "Outside of code, I enjoy video games, anime, and talking about technology. Technical/intermediate English (reading, writing, and day-to-day work context)."
     ],
     "skillsTitle": "Core Skills",
     "skills": {
@@ -66,18 +66,18 @@
         "type": "Full Time",
         "description": "Working in squads of 3 to 10 developers on integration engineering, digital solutions, capital markets, and card systems for financial institutions.",
         "highlights": [
-          "Migrated over 40 applications to Java 11, 17, and 21 (from versions 8, 11, and 17).",
+          "End-to-end migration of 40+ applications to Java 11, 17, and 21 (from versions 8, 11, and 17) driven by security and framework End-of-Life, authoring runbooks and shared team AI skills while enforcing organizational standards, SOLID principles, and SonarQube issue remediation.",
           "In a critical integration with over 200 recurring monthly failures, implemented middleware retry, improved logging, and built dashboards and alerts. Automated failures dropped to zero, and alerts now directly support the business team on isolated conflict cases requiring manual action.",
           "Developed and maintained REST APIs and microservices integrated asynchronously with Apache Camel, Kafka, Azure Service Bus/Event Hub, and IBM MQ.",
-          "Implemented distributed caching with Redis in critical APIs, reducing latency.",
-          "Configured CI/CD pipelines for Java applications on Azure and provisioned APIM and Application Gateway with Terraform."
+          "Implemented distributed caching with Redis in critical APIs.",
+          "Automated CI/CD pipelines for Java applications on Azure and provisioned APIM and Application Gateway with Terraform to enforce environment parity and compliance, eliminating configuration errors on UAT-to-PRD deployments."
         ],
         "skills": ["Java 8/11/17/21", "Spring Boot", "Spring Data", "Spring Security", "Apache Camel", "Kafka", "Azure Service Bus / Event Hub", "IBM MQ", "Redis", "Docker", "Kubernetes (AKS)", "Azure DevOps", "Jenkins", "Terraform", "Splunk", "Datadog", "Kibana"]
       },
       "orlandiaAgua": {
         "company": "Orlândia City Hall",
         "position": "Administrative Head of Water & Sewage Division",
-        "period": "2014 - 2016",
+        "period": "2014 - 2016 (internal appointment)",
         "location": "Orlândia, SP - On-site",
         "type": "Full Time",
         "description": "Led the administrative department and redesigned processes for an operation serving over 10,000 properties and ~10,000 monthly invoices.",
@@ -116,7 +116,7 @@
       {
         "title": "Postgraduate in Java Software Engineering and Corporate AI",
         "institution": "UNIPDS / Anhanguera",
-        "period": "In progress · Expected: Feb/2027",
+        "period": "Expected: Feb/2027",
         "status": "In progress",
         "description": "Backend engineering with Java, APIs, microservices, system architecture, concurrency, testing, cloud computing, and corporate AI integration."
       },
@@ -203,7 +203,7 @@
       "itLabel": "of experience in IT",
       "dev": "{years}+ years",
       "devLabel": "of experience as a dev",
-      "endToEnd": "End-to-end solutions"
+      "endToEnd": "spec-driven development"
     },
     "ctaProjects": "View Projects",
     "cta": "Contact Me",
@@ -225,6 +225,18 @@
         "repository": "Repository"
       },
       "items": {
+        "quickcupApi": {
+          "title": "QuickCup API",
+          "description": "Java and Spring Boot backend for order and service management, featuring API Key/Basic Auth security, Flyway migrations, and test coverage.",
+          "problem": "Centralize orders and role-based access control with traceability, security, and a reproducible environment.",
+          "architecture": "Java/Spring Boot REST API, Spring Security, PostgreSQL with Flyway, Docker Compose, JaCoCo, and OpenAPI/Swagger docs."
+        },
+        "asyncPaymentsApi": {
+          "title": "Async Payments API",
+          "description": "Java REST API that receives payment payloads, validates payment types, and publishes events to an AWS SQS queue for asynchronous processing.",
+          "problem": "Decouple payment intake from downstream processing while keeping immediate synchronous validation.",
+          "architecture": "Java, Spring Boot, Gradle, AWS SQS integration, domain validation, and unit/integration test suite."
+        },
         "festometria": {
           "title": "Festometria",
           "description": "Calculate the exact amount of food, beverages, and disposable supplies for your event, with a ready-to-shop list in supermarket package sizes.",

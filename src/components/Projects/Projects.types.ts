@@ -28,7 +28,7 @@ export type FeaturedProject = {
   architecture?: string;
   stack?: string[];
   image?: string | null;
-  href: string;
+  href?: string;
   repoUrl?: string;
   badge: string;
   category?: "featured" | "study";

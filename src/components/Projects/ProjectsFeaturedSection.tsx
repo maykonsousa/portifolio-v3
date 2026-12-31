@@ -21,12 +21,13 @@ type ProjectsFeaturedSectionProps = {
 function FeaturedProjectCard({ project }: Readonly<{ project: FeaturedProject }>) {
   const t = useTranslations("projects");
   const locale = useLocale();
+  const cardLink = project.href || project.repoUrl;
   return (
     <Card className="shadow-soft hover:shadow-medium transition-smooth group flex flex-col h-full w-full min-w-0">
       <CardContent className="p-0 flex-1">
         <div className="flex flex-col h-auto">
           {project.image ? (
-            <a href={project.href} target="_blank" rel="noreferrer" className="block w-full row-span-1">
+            <a href={cardLink} target="_blank" rel="noreferrer" className="block w-full row-span-1">
               <div 
                 className="relative w-full aspect-[16/9] flex items-center justify-center bg-gray-900 dark:bg-gray-800 overflow-hidden"
                 style={{ backgroundColor: project.backgroundColor || "transparent" }}
@@ -47,16 +48,18 @@ function FeaturedProjectCard({ project }: Readonly<{ project: FeaturedProject }>
 
           <div className="p-6 flex-1 row-span-1 flex flex-col">
             <h4 className="font-semibold mb-2 text-foreground dark:text-white">{project.title}</h4>
-            <div className="text-[0.3rem] text-foreground/70 dark:text-white/70 mb-2">
-              <a
-                href={project.href} 
-                target="_blank" 
-                rel="noreferrer"
-                className="text-muted-foreground hover:text-primary dark:hover:text-emerald-400 transition-smooth text-sm cursor-pointer"
-              >
-                https://{new URL(project.href).hostname}
-              </a>
-            </div>
+            {project.href && (
+              <div className="text-[0.3rem] text-foreground/70 dark:text-white/70 mb-2">
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-muted-foreground hover:text-primary dark:hover:text-emerald-400 transition-smooth text-sm cursor-pointer"
+                >
+                  https://{new URL(project.href).hostname}
+                </a>
+              </div>
+            )}
             <p className="text-foreground/80 dark:text-white/90 text-sm mb-3 leading-relaxed">{project.description}</p>
 
             {project.problem && (
@@ -92,9 +95,11 @@ function FeaturedProjectCard({ project }: Readonly<{ project: FeaturedProject }>
               <Badge variant="secondary" className="text-xs">
                 {project.badge}
               </Badge>
-              <Button variant="ghost" size="sm" href={project.href} target="_blank">
-                {t("highlighted.labels.visitSite")}
-              </Button>
+              {project.href && (
+                <Button variant="ghost" size="sm" href={project.href} target="_blank">
+                  {t("highlighted.labels.visitSite")}
+                </Button>
+              )}
               {project.repoUrl && (
                 <Button variant="ghost" size="sm" href={project.repoUrl} target="_blank">
                   <FiGithub className="h-3.5 w-3.5 mr-1" />
@@ -119,8 +124,8 @@ export function ProjectsFeaturedSection({ pages, studyProjects = [], currentPage
         onScroll={onScroll}
         className="flex gap-0 overflow-x-auto overflow-y-hidden pb-3 pr-2 snap-x snap-mandatory scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
-        {pages.map((page, pageIndex) => (
-          <div key={`featured-page-${pageIndex}`} className="w-full shrink-0 flex-none snap-start">
+        {pages.map((page) => (
+          <div key={`featured-page-${page.map((p) => p.id).join("-")}`} className="w-full shrink-0 flex-none snap-start">
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {page.map((project) => (
                 <FeaturedProjectCard key={project.id} project={project} />

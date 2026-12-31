@@ -202,6 +202,7 @@ export const Contact = () => {
                     <a
                       key={social.label}
                       href={social.url}
+                      aria-label={social.label}
                       className={`p-3 bg-muted rounded-lg transition-smooth ${social.color}`}
                       target="_blank"
                       rel="noopener noreferrer"

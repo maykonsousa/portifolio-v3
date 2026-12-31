@@ -76,10 +76,10 @@ export const Header = () => {
       <nav className="w-full px-4 sm:px-6 lg:px-8 py-4">
         <div className="flex items-center justify-between w-full">
           {/* Logo */}
-          <div className="text-xl font-bold tracking-tight text-gradient">Luis Zancanela</div>
+          <div className="text-xl font-bold tracking-tight text-gradient whitespace-nowrap">Luis Zancanela</div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-8">
             {navItems.map((item) => {
               const sectionId = item.href.replace("#", "");
               const isActive = activeSection === sectionId;
@@ -105,7 +105,7 @@ export const Header = () => {
           </div>
 
           {/* Social Links & Theme Toggle */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-4">
             <LanguageSwitcher />
             <ThemeToggle />
             <div className="w-px h-6 bg-border"></div>
@@ -143,7 +143,7 @@ export const Header = () => {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="lg:hidden"
             aria-label={isMobileMenuOpen ? t("closeMenu") : t("openMenu")}
             aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -157,7 +157,7 @@ export const Header = () => {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 space-y-4">
+          <div className="lg:hidden mt-4 pb-4 space-y-4">
             {navItems.map((item) => {
               const sectionId = item.href.replace("#", "");
               const isActive = activeSection === sectionId;

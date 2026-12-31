@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "next-intl";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { usePathname, useRouter } from "@/i18n/navigation";
 
 const localeMeta: Record<AppLocale, { label: string; flag: string }> = {
   "pt-BR": { label: "Português", flag: "🇧🇷" },
@@ -19,8 +18,6 @@ const flagImages: Record<AppLocale, string> = {
 
 export const LanguageSwitcher = () => {
   const locale = useLocale() as AppLocale;
-  const pathname = usePathname();
-  const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement | null>(null);
 
@@ -38,8 +35,9 @@ export const LanguageSwitcher = () => {
   const activeMeta = localeMeta[locale];
 
   const handleLocaleChange = (targetLocale: AppLocale) => {
-    router.replace(pathname, { locale: targetLocale });
     setIsOpen(false);
+    const targetPath = targetLocale === routing.defaultLocale ? "/" : `/${targetLocale}`;
+    window.location.assign(targetPath);
   };
 
   return (
@@ -57,7 +55,7 @@ export const LanguageSwitcher = () => {
           alt={locale}
           width={16}
           height={16}
-          quality={100}
+          unoptimized
           className="h-4 w-4"
           aria-hidden="true"
         />
@@ -92,6 +90,7 @@ export const LanguageSwitcher = () => {
                     alt={targetLocale}
                     width={16}
                     height={16}
+                    unoptimized
                     className="h-4 w-4"
                     aria-hidden="true"
                   />
