@@ -1,3 +1,11 @@
+# [1.11.0](https://github.com/didifive/portifolio/compare/v1.10.0...v1.11.0) (2026-12-31)
+
+
+### Features
+
+* **ui:** refine emerald/graphite theme, a11y, i18n alignment, and image fixes ([d6a8a7a](https://github.com/didifive/portifolio/commit/d6a8a7ab4fc3e0283231dfa2884f14e927de513b))
+* update vetor pessoal image ([c6444f4](https://github.com/didifive/portifolio/commit/c6444f4826e1109b689a40286dc84e6e9daf869c))
+
 # [1.10.0](https://github.com/didifive/portifolio/compare/v1.9.0...v1.10.0) (2026-09-27)
 
 
